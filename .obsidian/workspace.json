@@ -349,7 +349,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -364,7 +364,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "02_建立DESIGN"
+              "title": "01_快速开始"
             }
           },
           {
@@ -585,22 +585,22 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "0bfef57d47b6d287",
+  "active": "f5dde97a78656ae2",
   "lastOpenFiles": [
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/01_初始化与环境检查.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/03_目录与并行协作.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/角色说明.template.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/README.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/video-talkcraft/口播稿要求详解.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/镜头剧本.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/02_制作SOP.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/03_目录与并行协作.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/04_验收与返修.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/07_工具与环境.md",
