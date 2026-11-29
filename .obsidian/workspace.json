@@ -349,7 +349,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -364,7 +364,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "01_快速开始"
+              "title": "02_建立DESIGN"
             }
           },
           {
@@ -558,7 +558,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -585,13 +585,17 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "f5dde97a78656ae2",
+  "active": "0bfef57d47b6d287",
   "lastOpenFiles": [
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/01_初始化与环境检查.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/01_初始化与环境检查.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/03_目录与并行协作.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/角色说明.template.md",
@@ -613,7 +617,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/审稿建议.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/复盘.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/动作与声音标记.template.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/制作大段表.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/experience",
@@ -628,10 +631,8 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/5d0d6b26f17d0096815f68d907cc3267_MD5.svg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/9711d2e0eb8b67e93240b41f1138e300_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP",
     "_posts/AI/短视频/影视解说类/视频制作知识/Remotion/media/10f77f92047e7454dbb42304e5a551ac_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Remotion/media/3a8a6512c507c7990cedcae56a4a2e6e_MD5.webp",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Remotion/media/4ae6ef4f535b6c5bb09ed0421a0c3aa4_MD5.webp",
     "_posts/读书笔记/兴趣/未命名.canvas",
     "_posts/读书笔记/兴趣/未命名 1.canvas",
     "未命名.canvas",

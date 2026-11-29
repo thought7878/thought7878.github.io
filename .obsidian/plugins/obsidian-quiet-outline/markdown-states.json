@@ -49593,15 +49593,15 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md": {
-    "scroll": 5.725260416666667,
+    "scroll": 6.47229381443299,
     "cursor": {
       "from": {
-        "line": 13,
-        "ch": 0
+        "line": 19,
+        "ch": 35
       },
       "to": {
-        "line": 13,
-        "ch": 0
+        "line": 19,
+        "ch": 35
       }
     },
     "expandedKeys": [
@@ -49834,12 +49834,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 8,
-        "ch": 12
+        "line": 3,
+        "ch": 0
       },
       "to": {
-        "line": 8,
-        "ch": 12
+        "line": 3,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -49903,5 +49903,81 @@
       }
     },
     "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN 1.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN 1.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md": {
+    "scroll": 12.350260416666666,
+    "cursor": {
+      "from": {
+        "line": 37,
+        "ch": 8
+      },
+      "to": {
+        "line": 37,
+        "ch": 8
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
   }
 }
