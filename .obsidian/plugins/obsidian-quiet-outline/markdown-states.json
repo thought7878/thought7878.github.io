@@ -49502,7 +49502,7 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/video-talkcraft/口播稿要求详解.md": {
-    "scroll": 461.0218911523259,
+    "scroll": 455.240234375,
     "cursor": {
       "from": {
         "line": 478,
@@ -49563,22 +49563,345 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/ReadMe.md.md": {
-    "scroll": 294.4417317708333,
+    "scroll": 296.59765625,
     "cursor": {
       "from": {
-        "line": 321,
+        "line": 311,
+        "ch": 78
+      },
+      "to": {
+        "line": 311,
+        "ch": 78
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
         "ch": 0
       },
       "to": {
-        "line": 321,
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md": {
+    "scroll": 7.641927083333333,
+    "cursor": {
+      "from": {
+        "line": 43,
+        "ch": 0
+      },
+      "to": {
+        "line": 43,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/README.md": {
+    "scroll": 59.155056423611114,
+    "cursor": {
+      "from": {
+        "line": 66,
+        "ch": 0
+      },
+      "to": {
+        "line": 66,
         "ch": 0
       }
     },
     "expandedKeys": [
       "item-1-0",
-      "item-2-5",
-      "item-3-10",
-      "item-3-12"
+      "item-2-5"
     ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/02_制作SOP.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 13
+      },
+      "to": {
+        "line": 4,
+        "ch": 13
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/03_目录与并行协作.md": {
+    "scroll": 81.94986979166667,
+    "cursor": {
+      "from": {
+        "line": 103,
+        "ch": 144
+      },
+      "to": {
+        "line": 103,
+        "ch": 144
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/04_验收与返修.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 155,
+        "ch": 176
+      },
+      "to": {
+        "line": 155,
+        "ch": 176
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 51,
+        "ch": 100
+      },
+      "to": {
+        "line": 51,
+        "ch": 100
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/06_音效与配乐_可选.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 127,
+        "ch": 70
+      },
+      "to": {
+        "line": 127,
+        "ch": 70
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/07_工具与环境.md": {
+    "scroll": 21.464189296490392,
+    "cursor": {
+      "from": {
+        "line": 48,
+        "ch": 44
+      },
+      "to": {
+        "line": 48,
+        "ch": 44
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/08_来源与许可.md": {
+    "scroll": 11.201195431742983,
+    "cursor": {
+      "from": {
+        "line": 32,
+        "ch": 130
+      },
+      "to": {
+        "line": 32,
+        "ch": 130
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/09_DESIGN建立与校验.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 0
+      },
+      "to": {
+        "line": 9,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md": {
+    "scroll": 4.884479092841956,
+    "cursor": {
+      "from": {
+        "line": 18,
+        "ch": 34
+      },
+      "to": {
+        "line": 18,
+        "ch": 34
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 251,
+        "ch": 0
+      },
+      "to": {
+        "line": 251,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/镜头剧本.template.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 12,
+        "ch": 109
+      },
+      "to": {
+        "line": 12,
+        "ch": 109
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-7"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 15,
+        "ch": 54
+      },
+      "to": {
+        "line": 15,
+        "ch": 54
+      }
+    },
+    "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 20,
+        "ch": 0
+      },
+      "to": {
+        "line": 20,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/角色说明.template.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查 1.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/01_初始化与环境检查 1.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 15,
+        "ch": 54
+      },
+      "to": {
+        "line": 15,
+        "ch": 54
+      }
+    },
+    "expandedKeys": []
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/01_初始化与环境检查.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 12
+      },
+      "to": {
+        "line": 8,
+        "ch": 12
+      }
+    },
+    "expandedKeys": []
   }
 }
