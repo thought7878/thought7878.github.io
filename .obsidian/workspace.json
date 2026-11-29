@@ -349,7 +349,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md",
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -364,7 +364,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "01_两段演示"
+              "title": "02_建立DESIGN"
             }
           },
           {
@@ -587,13 +587,14 @@
   },
   "active": "0bfef57d47b6d287",
   "lastOpenFiles": [
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/02_生图生视频提示词示例.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/DESIGN.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/角色说明.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/02_生图生视频提示词示例.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/DESIGN.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
@@ -602,7 +603,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/角色说明.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/README.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/video-talkcraft/口播稿要求详解.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/镜头剧本.template.md",
