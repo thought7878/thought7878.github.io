@@ -49196,7 +49196,7 @@
     ]
   },
   "file:/Users/ll/.qoder-cn/plans/kindled-narrows-marten.md": {
-    "scroll": 11.162760416666666,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 25,
@@ -49535,18 +49535,20 @@
     ]
   },
   "DailyNote/Journal/01 Daily/2026/11/2026-11-29.md": {
-    "scroll": 23.759805411979325,
+    "scroll": 26.034505208333332,
     "cursor": {
       "from": {
-        "line": 41,
-        "ch": 31
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 41,
-        "ch": 31
+        "line": 31,
+        "ch": 0
       }
     },
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-1-1"
+    ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/未命名.md": {
     "scroll": 0,
@@ -49923,11 +49925,11 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 3,
+        "line": 5,
         "ch": 0
       },
       "to": {
-        "line": 3,
+        "line": 5,
         "ch": 0
       }
     },
@@ -49978,7 +49980,6 @@
       }
     },
     "expandedKeys": [
-      "item-2-0",
       "item-1-0"
     ]
   },
@@ -50033,7 +50034,7 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：短剧详情页与动画.md": {
-    "scroll": 157.0124362244898,
+    "scroll": 127.85612403100775,
     "cursor": {
       "from": {
         "line": 168,
@@ -50047,6 +50048,40 @@
     "expandedKeys": [
       "item-2-0",
       "item-1-0"
+    ]
+  },
+  "DailyNote/Journal/01 Daily/2026/11/2026-11-30.md": {
+    "scroll": 23.759805411979325,
+    "cursor": {
+      "from": {
+        "line": 28,
+        "ch": 0
+      },
+      "to": {
+        "line": 28,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-1"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：12 套页面.md": {
+    "scroll": 127.228515625,
+    "cursor": {
+      "from": {
+        "line": 150,
+        "ch": 0
+      },
+      "to": {
+        "line": 150,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-7",
+      "item-1-5"
     ]
   }
 }

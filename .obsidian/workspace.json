@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DailyNote/Journal/01 Daily/2026/11/2026-11-29.md",
+                "file": "DailyNote/Journal/01 Daily/2026/11/2026-11-30.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-11-29"
+              "title": "2026-11-30"
             }
           },
           {
@@ -344,30 +344,6 @@
             }
           },
           {
-            "id": "0bfef57d47b6d287",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：短剧详情页与动画.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "设计：短剧详情页与动画"
-            }
-          },
-          {
             "id": "f07fccf8f8e6904e",
             "type": "leaf",
             "state": {
@@ -390,9 +366,33 @@
               "icon": "lucide-file",
               "title": "kindled-narrows-marten"
             }
+          },
+          {
+            "id": "0bfef57d47b6d287",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：12 套页面.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "设计：12 套页面"
+            }
           }
         ],
-        "currentTab": 14
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
@@ -588,7 +588,13 @@
   "active": "0bfef57d47b6d287",
   "lastOpenFiles": [
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：12 套页面.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md",
+    "file:/Users/ll/.qoder-cn/plans/kindled-narrows-marten.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：短剧详情页与动画.md",
+    "DailyNote/Journal/01 Daily/2026/11/2026-11-30.md",
+    "DailyNote/Journal/01 Daily/2026/11/2026-11-29.md",
+    "DailyNote/Journal/01 Daily/2026_学习、复习记录.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/角色说明.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
@@ -596,7 +602,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/02_生图生视频提示词示例.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/DESIGN.template.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/01_初始化与环境检查.md",
@@ -612,11 +617,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/07_工具与环境.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/08_来源与许可.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/09_DESIGN建立与校验.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/素材来源.template.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/本期说明.template.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/接入说明.template.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/开工任务.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/experience",
