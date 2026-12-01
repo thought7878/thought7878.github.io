@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DailyNote/Journal/01 Daily/2026/11/2026-11-30.md",
+                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-11-30"
+              "title": "2026-12-01"
             }
           },
           {
@@ -368,54 +368,6 @@
             }
           },
           {
-            "id": "0bfef57d47b6d287",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "2.分集 制作"
-            }
-          },
-          {
-            "id": "63d221d1283494fa",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_posts/AI/短视频/影视解说类/实现流程/视频内容/数剧周榜_11-23到11-29_口播稿+分镜脚本.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "数剧周榜_11-23到11-29_口播稿+分镜脚本"
-            }
-          },
-          {
             "id": "db7e1eb9aab24503",
             "type": "leaf",
             "state": {
@@ -438,9 +390,57 @@
               "icon": "lucide-file",
               "title": "风格提示词_全库"
             }
+          },
+          {
+            "id": "0bfef57d47b6d287",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/02_制作SOP.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "02_制作SOP"
+            }
+          },
+          {
+            "id": "63d221d1283494fa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2.分集 制作"
+            }
           }
         ],
-        "currentTab": 15
+        "currentTab": 17
       }
     ],
     "direction": "vertical"
@@ -633,15 +633,24 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "f5dde97a78656ae2",
+  "active": "63d221d1283494fa",
   "lastOpenFiles": [
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md",
     "_posts/AI/短视频/影视解说类/实现流程/视频内容/数剧周榜_11-23到11-29_口播稿+分镜脚本.md",
-    "file:/Users/ll/Doubao/chats/2026-11-30/new-chat-1/数剧周榜_11-23到11-29_口播稿+分镜脚本.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/02_制作SOP.md",
     "file:/Volumes/outside/短视频制作/风格方案4_db_没有内容简介/风格提示词_全库.md",
-    "file:/Volumes/outside/短视频制作/风格方案4_db/风格提示词_全库.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/03_文案检查_可选.md",
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-01.md",
+    "DailyNote/Journal/01 Daily/2026/11/2026-11-30.md",
+    "DailyNote/Journal/01 Daily/2026/12",
+    "DailyNote/Journal/01 Daily/2026_学习、复习记录.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/制作大段表.template.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/DESIGN.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/03_文案检查_可选.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
+    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
+    "file:/Users/ll/Doubao/chats/2026-11-30/new-chat-1/数剧周榜_11-23到11-29_口播稿+分镜脚本.md",
+    "file:/Volumes/outside/短视频制作/风格方案4_db/风格提示词_全库.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/02_建立DESIGN.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：12 套页面.md",
     "file:/Users/ll/.qoder-cn/plans/kindled-narrows-marten.md",
@@ -649,22 +658,14 @@
     "file:/Volumes/outside/短视频制作/风格方案4_db/风格提示词.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：短剧详情页与动画.md",
-    "DailyNote/Journal/01 Daily/2026/11/2026-11-30.md",
     "DailyNote/Journal/01 Daily/2026/11/2026-11-29.md",
-    "DailyNote/Journal/01 Daily/2026_学习、复习记录.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/角色说明.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/02_建立DESIGN.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/02_生图生视频提示词示例.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/DESIGN.template.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts/01_初始化与环境检查.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/03_目录与并行协作.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/README.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/experience",
@@ -678,7 +679,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/073c4272fdc5be3ad82fd6845d49ea76_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/5d0d6b26f17d0096815f68d907cc3267_MD5.svg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/9711d2e0eb8b67e93240b41f1138e300_MD5.jpg",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media",
     "_posts/AI/短视频/影视解说类/视频制作知识/Remotion/media/10f77f92047e7454dbb42304e5a551ac_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Remotion/media/3a8a6512c507c7990cedcae56a4a2e6e_MD5.webp",
     "_posts/读书笔记/兴趣/未命名.canvas",
