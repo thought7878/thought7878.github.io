@@ -50168,15 +50168,15 @@
     ]
   },
   "file:/Volumes/outside/短视频制作/风格方案4_db_没有内容简介/风格提示词_全库.md": {
-    "scroll": 131.55014174344436,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 144,
-        "ch": 66
+        "line": 151,
+        "ch": 0
       },
       "to": {
-        "line": 144,
-        "ch": 66
+        "line": 151,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -50264,17 +50264,34 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤.md": {
-    "scroll": 0.7878787878787878,
+    "scroll": 39.84375,
     "cursor": {
       "from": {
-        "line": 2,
-        "ch": 0
+        "line": 57,
+        "ch": 12
       },
       "to": {
-        "line": 20,
-        "ch": 0
+        "line": 57,
+        "ch": 12
       }
     },
     "expandedKeys": []
+  },
+  "file:/Volumes/outside/短视频制作/风格方案4_db_没有内容简介/提示词_44套_可直接粘贴.md": {
+    "scroll": 225.7275390625,
+    "cursor": {
+      "from": {
+        "line": 601,
+        "ch": 22
+      },
+      "to": {
+        "line": 601,
+        "ch": 22
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-3"
+    ]
   }
 }
