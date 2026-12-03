@@ -368,30 +368,6 @@
             }
           },
           {
-            "id": "0bfef57d47b6d287",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "05_文案检查_可选"
-            }
-          },
-          {
             "id": "63d221d1283494fa",
             "type": "leaf",
             "state": {
@@ -582,7 +558,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -609,11 +585,13 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "b3f2d3953c35f9d1",
+  "active": "f5dde97a78656ae2",
   "lastOpenFiles": [
-    "file:/Volumes/outside/短视频制作/风格方案4_db_没有内容简介/风格提示词_全库.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md",
+    "_posts/AI/短视频/影视解说类/教程/全网 150 万播放的 AI 动画，怎么做的？分享我的制作全流程.md",
+    "file:/Users/ll/.qoder-cn/plans/kindled-narrows-marten.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md",
+    "file:/Volumes/outside/短视频制作/风格方案4_db_没有内容简介/风格提示词_全库.md",
     "file:/Volumes/1T/第08期_ORCA/01_稿件/第08期_ORCA_逐字稿_初稿_v01.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-03.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-02.md",
@@ -636,8 +614,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/03_文案检查_可选.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
-    "file:/Volumes/outside/短视频制作/风格方案4_db/风格提示词_全库.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts",
