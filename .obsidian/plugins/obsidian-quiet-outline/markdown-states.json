@@ -49906,15 +49906,17 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 0,
+        "line": 12,
         "ch": 0
       },
       "to": {
-        "line": 0,
+        "line": 12,
         "ch": 0
       }
     },
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-1-0"
+    ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md": {
     "scroll": 0,
@@ -50469,7 +50471,7 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/如何使用.md": {
-    "scroll": 174.15071614583334,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 188,
@@ -50485,6 +50487,49 @@
       "item-1-16",
       "item-1-0",
       "item-2-2"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_work.md": {
+    "scroll": 94.5517578125,
+    "cursor": {
+      "from": {
+        "line": 100,
+        "ch": 11
+      },
+      "to": {
+        "line": 100,
+        "ch": 11
+      }
+    },
+    "expandedKeys": [
+      "item-1-16",
+      "item-1-0",
+      "item-2-0",
+      "item-2-5",
+      "item-3-8"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md": {
+    "scroll": 12.369565217391305,
+    "cursor": {
+      "from": {
+        "line": 20,
+        "ch": 318
+      },
+      "to": {
+        "line": 20,
+        "ch": 318
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-1-5",
+      "item-2-7",
+      "item-2-11",
+      "item-2-15",
+      "item-2-21",
+      "item-2-27",
+      "item-1-32"
     ]
   }
 }
