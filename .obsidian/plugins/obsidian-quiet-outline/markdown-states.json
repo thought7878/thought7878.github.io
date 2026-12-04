@@ -49906,12 +49906,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 3,
-        "ch": 3
+        "line": 0,
+        "ch": 0
       },
       "to": {
-        "line": 3,
-        "ch": 3
+        "line": 0,
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -50262,15 +50262,15 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤.md": {
-    "scroll": 0,
+    "scroll": 18.833333333333332,
     "cursor": {
       "from": {
-        "line": 9,
-        "ch": 25
+        "line": 26,
+        "ch": 48
       },
       "to": {
-        "line": 9,
-        "ch": 25
+        "line": 26,
+        "ch": 48
       }
     },
     "expandedKeys": []
@@ -50403,7 +50403,7 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计：镜头.md": {
-    "scroll": 66.44856770833333,
+    "scroll": 58.493489583333336,
     "cursor": {
       "from": {
         "line": 76,
@@ -50415,7 +50415,6 @@
       }
     },
     "expandedKeys": [
-      "item-2-3",
       "item-1-0"
     ]
   },
@@ -50465,8 +50464,26 @@
       }
     },
     "expandedKeys": [
-      "item-2-1",
-      "item-1-0"
+      "item-1-0",
+      "item-2-1"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/如何使用.md": {
+    "scroll": 194.43391927083334,
+    "cursor": {
+      "from": {
+        "line": 207,
+        "ch": 80
+      },
+      "to": {
+        "line": 207,
+        "ch": 80
+      }
+    },
+    "expandedKeys": [
+      "item-1-16",
+      "item-1-0",
+      "item-2-2"
     ]
   }
 }
