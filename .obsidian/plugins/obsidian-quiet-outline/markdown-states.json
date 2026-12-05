@@ -48121,18 +48121,21 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md": {
-    "scroll": 269.67100694444446,
+    "scroll": 353.8245667376102,
     "cursor": {
       "from": {
-        "line": 332,
+        "line": 323,
         "ch": 0
       },
       "to": {
-        "line": 332,
+        "line": 323,
         "ch": 0
       }
     },
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-1-11",
+      "item-2-13"
+    ]
   },
   "DailyNote/Journal/01 Daily/2026/11/2026-11-11.md": {
     "scroll": 26.992838541666668,
@@ -48660,15 +48663,15 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/实现流程/视频要求.md": {
-    "scroll": 14.772135416666666,
+    "scroll": 80.13585069444444,
     "cursor": {
       "from": {
-        "line": 21,
-        "ch": 57
+        "line": 88,
+        "ch": 5
       },
       "to": {
-        "line": 21,
-        "ch": 61
+        "line": 88,
+        "ch": 7
       }
     },
     "expandedKeys": []
@@ -50264,15 +50267,15 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤.md": {
-    "scroll": 0.8888888888888888,
+    "scroll": 9.506944444444445,
     "cursor": {
       "from": {
-        "line": 7,
-        "ch": 15
+        "line": 30,
+        "ch": 0
       },
       "to": {
-        "line": 7,
-        "ch": 15
+        "line": 21,
+        "ch": 11
       }
     },
     "expandedKeys": []
@@ -50374,20 +50377,20 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/动效选型_awesome-ai-motion.md": {
-    "scroll": 71.97147413182141,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 48,
-        "ch": 11
+        "line": 11,
+        "ch": 0
       },
       "to": {
-        "line": 48,
-        "ch": 11
+        "line": 11,
+        "ch": 0
       }
     },
     "expandedKeys": [
-      "item-2-1",
-      "item-1-0"
+      "item-1-0",
+      "item-2-1"
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/正文镜头剧本.md": {
@@ -50438,15 +50441,15 @@
     ]
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-04.md": {
-    "scroll": 23.759805411979325,
+    "scroll": 27.333220108695652,
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -50502,34 +50505,59 @@
       }
     },
     "expandedKeys": [
-      "item-1-16",
       "item-1-0",
-      "item-2-0",
-      "item-2-5",
-      "item-3-8"
+      "item-1-5",
+      "item-3-8",
+      "item-2-5"
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md": {
-    "scroll": 12.369565217391305,
+    "scroll": 80.51953125,
     "cursor": {
       "from": {
-        "line": 20,
-        "ch": 318
+        "line": 103,
+        "ch": 0
       },
       "to": {
-        "line": 20,
-        "ch": 318
+        "line": 103,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-5"
+    ]
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-05.md": {
+    "scroll": 23.759805411979325,
+    "cursor": {
+      "from": {
+        "line": 30,
+        "ch": 6
+      },
+      "to": {
+        "line": 30,
+        "ch": 6
+      }
+    },
+    "expandedKeys": [
+      "item-1-1"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/动效选型_awesome-ai-motion.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 0
+      },
+      "to": {
+        "line": 11,
+        "ch": 0
       }
     },
     "expandedKeys": [
       "item-1-0",
-      "item-1-5",
-      "item-2-7",
-      "item-2-11",
-      "item-2-15",
-      "item-2-21",
-      "item-2-27",
-      "item-1-32"
+      "item-2-1"
     ]
   }
 }
