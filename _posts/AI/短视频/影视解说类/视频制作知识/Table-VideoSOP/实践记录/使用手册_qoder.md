@@ -155,16 +155,6 @@ DESIGN 还没确认时只准备测试入口，不生成冒充已确认规范的�
 **目的**：把「喜欢什么样子、怎样运动」变成可执行规范。**静态和动态分别确认。**
 
 ### ① 静态候选
-```
-读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md。
-任务：只做本期静态设计测试，不写 DESIGN.md，不开始正式动画，不安装依赖。
-内容：十部 90 分以上短剧推荐，1080×1920 竖屏，手机端 9:16；开场十张详情页卡片轮播，详情页参考风格方案库。
-参考：开场1.mp4、开场2.mp4 只借卡片轮播机制；风格方案库 44 套只作候选，不直接视为已采用。
-先问我：想要的观感、不喜欢的观感、详情页全片统一还是按剧换风格。如果我没有补充，就从风格库选 3–4 套有实质差异的方案做同内容对比。
-用同一段中性内容制作 3–4 个真实 1080×1920 静态方案，展示背景、字体、层级、图形和详情页布局；候选保存到 00_系列测试/静态/，说明每个方案解决什么判断、与参考的差异和仍需比较什么。不要生成冒充已确认规范的文件。
-
-最后给我下一条可以直接复制的开工提示词。
-```
 
 ```
 读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md。
@@ -177,9 +167,58 @@ DESIGN 还没确认时只准备测试入口，不生成冒充已确认规范的�
 角色：不使用。
 请用同一段中性内容制作 4 个真实 1080×1920 静态方案，展示背景、字体、层级、图形和详情页布局；候选保存到 00_系列测试/静态/，说明每个方案解决什么判断、与参考的差异和仍需比较什么。不要生成冒充已确认规范的文件。
 
-最后给我下一条可以直接复制的开工提示词。
+最后给我下一条可以直接复制的开工提示词，并说明执行哪一步。
 ```
 
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/静态测试说明.md。
+任务：只做 FA／EA 的真实剧名静态适配，不写 DESIGN.md，不开始正式动画，不安装依赖。
+已定：保留 FA 高级灰、EA 紫霄星；五层结构沿用；纯文字／图形；标题尽量一行，FA 56px、EA 54px，放不下再断行；不自行增加第三套风格。
+请用真实内容和真实剧名做 4 张 1080×1920 静态页：d02《这个家我罩了2》与 d08《大唐憨婿之我姐姐是太子妃 第六季》用 FA；d03《咱家剑宗团宠小师妹 第六季》与 d10《万妖图录传 第十五季》用 EA。标题、类型、题材、集数、核心看点、适合人群按原稿，不改稿。
+重点检查：真实剧名是否单行、断行位置、FA 对历史／唐风题材的匹配度、EA 粒子是否压字、五层结构在真实文案长度下是否仍成立。
+输出到 00_系列测试/静态/真实剧名_FA_EA/，附说明：每页用了什么字号和断行策略、与 05／06 样张的差异、仍需比较什么。不要生成冒充已确认规范的文件。
+
+最后给我下一条可以直接复制的开工提示词，并说明执行哪一步。
+```
+
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/静态测试说明.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/真实剧名_FA_EA/说明.md。
+任务：把已验证的 FA／EA 规则扩展到剩余六部真实剧名静态页，不写 DESIGN.md，不开始正式动画，不安装依赖。
+已定：FA 高级灰、EA 紫霄星；五层结构沿用；纯文字／图形；标题尽量一行，FA 56px、EA 54px，放不下再断行；长题材胶囊用 26px；不自行增加第三套风格。d02 暂按“第2季”写法，d08 暂按 FA 冷灰唐风保留，均在说明里标注待确认。
+请做 d01《朕有全明星阵容 第四季》、d07《温夜潮湿》用 FA；d04《魔神人生：弃子问天 第四季》、d05《觉醒伪神：神明弃我我自为神9》、d06《车粉人狠7》、d09《满院亲戚全是上古大妖 第八季》用 EA。标题、类型、题材、集数、核心看点、适合人群按原稿，不改稿。
+标题末尾数字按季数胶囊处理，保持数字不变；如果原稿没有“第”字，先标注处理方式，不擅自改文案。
+重点检查：d01 历史／朝堂与 FA 的匹配度；d04 长标题、书院与水墨打斗；d05 神明／天雷与 EA 粒子；d06 无限流／循环；d07 都市爱情用 FA；d09 现代大妖用 EA；五层结构在两条或三条看点下的高度与留白。
+输出到 00_系列测试/静态/剩余六部_FA_EA/，附说明：每页字号、断行、季数处理、与已有四张真实剧名页的差异、仍需比较什么。不要生成冒充已确认规范的文件。
+
+最后给我下一条可以直接复制的开工提示词，并说明执行哪一步。
+```
+
+执行下一步：
+下一步是 **静态收口** ：把十张 1080×1920 合并成十部总览，做跨页一致性核对，确认两族映射、三种季数写法、两／三条看点节奏。仍不是 DESIGN 定稿，也不是动态测试。
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/静态测试说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/真实剧名_FA_EA/说明.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/剩余六部_FA_EA/说明.md。
+任务：做十部静态页合并总览与跨页一致性核对，不写 DESIGN.md，不开始正式动画，不安装依赖。
+把十张 1080×1920 静态页按 d01–d10 顺序合成十部总览，并逐项核对：标题字号与断行、季数写法、26px 题材胶囊、两条／三条看点、FA／EA 分配、安全区。
+重点列出：d02／d05／d06 的“第N季”补写是否统一；d07 无季数时标题区留白；d08 三条看点是否仍最挤；d01 历史纹样、d04 水墨、d06 粉色强调、d09 现代大妖是否需要 FA／EA 族内变体。
+输出到 00_系列测试/静态/十部总览/，附跨页对照表和仍需确认项；不要生成冒充已确认规范的文件。
+
+最后给我下一条可以直接复制的开工提示词，并说明执行哪一步。
+```
+完成后，下一步才是根据你的确认整理`DESIGN.md` 候选，再进入动态测试。
+
+下一步执行哪一步：
+下一步是 DESIGN 候选整理 ：把十页核对结论整理成一份候选规范草案，先交你确认；不是正式`DESIGN.md` ，也不是动态测试。
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/静态测试说明.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部总览/说明.md。
+任务：整理 DESIGN 候选草案，不写根目录 DESIGN.md，不开始正式动画，不安装依赖。
+先列出需要我确认的项：d02／d05／d06 的“第N季”补写；d07 无季数留白与短标题 64px；d08 三条看点；d01／d08 的 FA 历史／唐风变体；d04 水墨、d06 粉色、d09 现代大妖的 EA 族内变体；26px 题材胶囊是否放大。
+再按 templates/DESIGN.template.md 的字段给出候选规范：FA／EA 分族、通过／不通过样本、标题字号与断行、季数规则、题材胶囊、看点数量、卡片与安全区、运动预留、例外条款。
+输出到 00_系列测试/静态/十部总览/DESIGN候选草案.md，标注“候选未确认”；不要生成冒充已确认规范的 DESIGN.md。
+
+最后给我下一条可以直接复制的开工提示词，并说明执行哪一步。
+```
+
+---
 
 ```text
 读取 AGENTS.md 和 templates/DESIGN.template.md，准备本系列静态设计测试。
@@ -200,6 +239,7 @@ DESIGN 还没确认时只准备测试入口，不生成冒充已确认规范的�
 - **「不喜欢的观感」别偷懒**——排除项比"想要"更省返工。
 - 「参考图及职责」要**逐张说明借鉴什么**（画风／构图／身份／道具），不写"参考这张"。
 - 纯 MG 路线必须找 **MG 参考**，不能拿实拍/AI 整图充当；且要看它**能不能动**（哪些部件可形变、移动、受力）。
+
 
 ### ② 动态测试（静态确认后）
 
