@@ -206,7 +206,7 @@ DESIGN 还没确认时只准备测试入口，不生成冒充已确认规范的�
 ```
 完成后，下一步才是根据你的确认整理`DESIGN.md` 候选，再进入动态测试。
 
-下一步执行哪一步：
+~~下一步执行哪一步：~~
 下一步是 DESIGN 候选整理 ：把十页核对结论整理成一份候选规范草案，先交你确认；不是正式`DESIGN.md` ，也不是动态测试。
 ```
 读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/静态测试说明.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部总览/说明.md。
@@ -217,6 +217,45 @@ DESIGN 还没确认时只准备测试入口，不生成冒充已确认规范的�
 
 最后给我下一条可以直接复制的开工提示词，并说明执行哪一步。
 ```
+
+```
+
+根据风格方案，重新设计这十部剧的每一部，每一部剧有3个候选，
+单部剧详情页的布局、风格方案的参考：
+- 文件、说明文档的目录：`/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/`
+- 说明文档：`/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/说明文档.md`
+
+最后给我下一条可以直接复制的开工提示词，并说明执行哪一步。
+
+```
+下一条开工提示词执行哪一步：
+下一步是 候选收敛 ：从每部 3 个候选里提出主选／备选／淘汰，先不改图。不是 DESIGN 定稿，也不是动态测试。
+```
+
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/说明.md。
+任务：做十部三候选的收敛建议，不写 DESIGN.md，不开始动画，不安装依赖，不改图。
+逐部从 3 个候选里给出主选、备选、淘汰，理由只按：题材匹配、标题与文案可读、五层结构、纯文字／图形、手机安全区、后续动态可行性。
+重点标注需要我确认的例外：d08 三条看点、d02／d05／d06 的“第N季”补写、d07 无季数留白、26px 题材胶囊、d02 IC 与 d09 BD 的白色框母题、d05 EB 的西幻偏移。
+输出到 00_系列测试/静态/十部三选/收敛建议.md，附十部收敛表和仍需确认项；等我确认后再精修选中的页面。不要生成冒充已确认规范的文件。
+
+最后给我下一步可以直接复制的开工提示词，并说明执行哪一步。
+```
+下一条开工提示词执行哪一步：
+下一步是 范围确认与精修任务书 ，不是改图、不是 DESIGN 定稿。
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/收敛建议.md。
+
+任务：做“范围确认与精修任务书”，不改图、不写 DESIGN.md、不开始动画、不安装依赖。
+先列两条路线的影响：
+A 继续只走 FA／EA：d01、d04、d05、d06、d07、d08、d09 回到旧 FA／EA 页，d02／d03／d10 用收敛建议里的主选。
+B 扩大风格范围：d01 DA、d02 FA、d03 EA、d04 DB、d05 DD、d06 KB、d07 BB、d08 DA、d09 JA、d10 EA 进入精修，每部留一个备选对照。
+逐条写清：要改哪些页面、保留哪些旧页、例外怎么处理（d08 三条看点、d02／d05／d06 第N季、d07 无季数留白、26px 题材胶囊、d02 IC 与 d09 BD 白框母题、d05 EB 西幻偏移）、动态风险与需要补的测试。
+给我一张确认表，分别给出 A／B 的推荐理由，但不替我决定；输出到 00_系列测试/静态/十部三选/范围确认与精修任务书.md，等我确认后再改图。不要生成冒充已确认规范的文件。
+
+最后给我下一步可以直接复制的开工提示词，并说明执行哪一步。
+```
+
+
 
 ---
 
