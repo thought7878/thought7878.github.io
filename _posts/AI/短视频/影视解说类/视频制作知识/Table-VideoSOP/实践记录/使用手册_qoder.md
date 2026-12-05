@@ -156,6 +156,28 @@ DESIGN 还没确认时只准备测试入口，不生成冒充已确认规范的�
 
 ### ① 静态候选
 
+```text
+读取 AGENTS.md 和 templates/DESIGN.template.md，准备本系列静态设计测试。
+内容类型与受众：[填写]
+想要的观感：[填写]
+不喜欢的观感：[填写]
+画幅与观看场景：[填写]
+参考图及职责：[路径；分别说明画风、构图、身份或道具]
+角色：[角色说明路径／不使用]
+
+先区分已经明确的偏好和待比较项。用同一段中性内容制作少量有实质区别的真实画面方案，展示背景、字体、层级、图形和角色的配合，保留可编辑参数。
+能够程序绘制或用已提供素材完成的，直接按当前授权制作；需要生成式图片时，准备完整提示词和上传说明交给我手动生成。
+干净设计图与说明分开，不以占位框代替真实外观。候选保存到 00_系列测试/静态/，告诉我应重点比较什么。
+这一步不把候选写成已确认的 DESIGN。
+```
+
+**怎么写**
+- **「不喜欢的观感」别偷懒**——排除项比"想要"更省返工。
+- 「参考图及职责」要**逐张说明借鉴什么**（画风／构图／身份／道具），不写"参考这张"。
+- 纯 MG 路线必须找 **MG 参考**，不能拿实拍/AI 整图充当；且要看它**能不能动**（哪些部件可形变、移动、受力）。
+
+---
+
 ```
 读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md。
 任务：只做本期静态设计测试，不写 DESIGN.md，不开始正式动画，不安装依赖。
@@ -255,30 +277,50 @@ B 扩大风格范围：d01 DA、d02 FA、d03 EA、d04 DB、d05 DD、d06 KB、d07
 最后给我下一步可以直接复制的开工提示词，并说明执行哪一步。
 ```
 
+下一步执行哪一步：
+下一步取决于 A／B；下面两条都可直接复制，不用改字。
+如果选 A：继续 FA／EA
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/收敛建议.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/范围确认与精修任务书.md。
+我选 A：继续只走 FA／EA。
+任务：按任务书第二节做局部精修，不改风格、不扩范围、不写 DESIGN.md、不开始动画、不安装依赖。
+先做三张样张：d07 FA 无季数留白压缩；d08 FA 三条看点；d05 EA 的 26px 题材胶囊在 540×960 手机预览下的可读性。
+保留旧页不覆盖，样张输出到 00_系列测试/静态/范围精修_A/，附说明：改了什么、没改什么、安全区、仍需确认什么。不要生成冒充已确认规范的文件。
+```
+如果选 B：扩大风格范围
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/收敛建议.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/范围确认与精修任务书.md。
 
+我选 B：扩大风格范围，按 10 个主选精修。
 
----
+任务：按任务书第三节先做三张高风险样张：d05 DD 天雷／金云、d08 DA 三条看点、d09 JA 烛火／绿雾；不改文案、不写 DESIGN.md、不开始动画、不安装依赖。
+先解决标题与看点压字、三条卡片高度、底部安全区；保留旧页和候选页不覆盖。样张输出到 00_系列测试/静态/范围精修_B/，附说明：改了什么、动态风险、仍需确认什么。不要生成冒充已确认规范的文件。
 
-```text
-读取 AGENTS.md 和 templates/DESIGN.template.md，准备本系列静态设计测试。
-内容类型与受众：[填写]
-想要的观感：[填写]
-不喜欢的观感：[填写]
-画幅与观看场景：[填写]
-参考图及职责：[路径；分别说明画风、构图、身份或道具]
-角色：[角色说明路径／不使用]
+最后给我下一步可以直接复制的开工提示词，并说明执行哪一步。
+```
+执行哪一步：A 版是“FA／EA 局部精修”，先出 d07／d08／26px 三张样张；B 版是“主选精修”，先出 d05／d08／d09 三张高风险样张。两者都还不是`DESIGN.md` ，也不是正式动画。
 
-先区分已经明确的偏好和待比较项。用同一段中性内容制作少量有实质区别的真实画面方案，展示背景、字体、层级、图形和角色的配合，保留可编辑参数。
-能够程序绘制或用已提供素材完成的，直接按当前授权制作；需要生成式图片时，准备完整提示词和上传说明交给我手动生成。
-干净设计图与说明分开，不以占位框代替真实外观。候选保存到 00_系列测试/静态/，告诉我应重点比较什么。
-这一步不把候选写成已确认的 DESIGN。
+下一步执行哪一步：
+下一步是把这三张的修正规则扩展到剩余七部主选：d01 DA、d02 FA、d03 EA、d04 DB、d06 KB、d07 BB、d10 EA。仍不是`DESIGN.md` ，也不是正式动画。建议先确认三张，再复制下面这条。
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/templates/DESIGN.template.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/prompts/02_建立DESIGN.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/收敛建议.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/十部三选/范围确认与精修任务书.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/范围精修_B/说明.md。
+
+任务：以 d05 DD／d08 DA／d09 JA 三张精修样张为基线，精修剩余七部主选：d01 DA、d02 FA、d03 EA、d04 DB、d06 KB、d07 BB、d10 EA。不改文案、不写 DESIGN.md、不开始动画、不安装依赖。
+逐部沿用：标题与背景的压字处理；看点卡与人群卡的暗底／对比；标题字号与右边距；底部安全区。不保留d08 的三条看点的分隔线，其余七部的看点也不加分隔线。
+保留旧页和候选页不覆盖；输出到 00_系列测试/静态/范围精修_B/剩余七部/，附说明：每页改了什么、安全区、动态风险、仍需确认什么。不要生成冒充已确认规范的文件。
+
+最后给我下一步可以直接复制的开工提示词，并说明执行哪一步。
 ```
 
-**怎么写**
-- **「不喜欢的观感」别偷懒**——排除项比"想要"更省返工。
-- 「参考图及职责」要**逐张说明借鉴什么**（画风／构图／身份／道具），不写"参考这张"。
-- 纯 MG 路线必须找 **MG 参考**，不能拿实拍/AI 整图充当；且要看它**能不能动**（哪些部件可形变、移动、受力）。
-
+下一步执行哪一步：
+下一步是 从静态精修进入动态测试 ：用 d05／d08／d09 三张基线各做一小段 3 秒背景动效，只验证压字、卡片高度和底部安全区，不写`DESIGN.md` 。这条会开始动态测试；如果还没准备开始动画，就先不要复制。
+```
+读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/AGENTS.md，再读取 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/experience/视觉叙事与连续MG.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/experience/镜头推进与转场.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/第01期_热门高分短剧1_trae/00_本期控制/本期说明.md、/Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/测试入口.md 和 /Users/ll/Desktop/资料/视频博主/Table-VideoSOP/00_系列测试/静态/范围精修_B/说明.md。
+任务：用 d05 DD、d08 DA、d09 JA 三张精修静态页做 3 秒背景动态测试；不写 DESIGN.md、不安装依赖、不改文案、不覆盖静态页。
+只动背景层：d05 神光／雷纹在后层呼吸，不能穿透顶部暗底；d08 只动金线边框光，三条看点与卡片保持静止；d09 烛火／绿雾缓慢漂移，不能拉低正文对比度。
+每页检查：标题与看点不被压、d08 三条卡片高度稳定、底部适合人群仍在安全区；动作要能停稳，不用持续漂浮填满画面。
+输出到 00_系列测试/动态/B路线_三张/，每页给 3 秒循环预览、关键帧和说明：动了什么、没动什么、压字与安全区结论、仍需确认什么。不要生成冒充已确认规范的文件。
+```
 
 ### ② 动态测试（静态确认后）
 
