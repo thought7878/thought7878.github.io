@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-06.md",
+                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-07.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-06"
+              "title": "2026-12-07"
             }
           },
           {
@@ -558,7 +558,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -585,13 +585,15 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "fcdb747f0d7ac8de",
+  "active": "f5dde97a78656ae2",
   "lastOpenFiles": [
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-07.md",
+    "DailyNote/Journal/01 Daily/2026/12/media",
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-06.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/经验/卡片轮播开场.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/经验",
-    "DailyNote/Journal/01 Daily/2026/12/2026-12-06.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-05.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤.md",
     "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_work.md",
@@ -613,8 +615,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md",
     "file:/Volumes/outside/短视频制作/风格方案4_db_没有内容简介/风格提示词_全库.md",
     "file:/Volumes/1T/第08期_ORCA/01_稿件/第08期_ORCA_逐字稿_初稿_v01.md",
-    "DailyNote/Journal/01 Daily/2026/12/2026-12-02.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/动画/参考的动画.md",
     "DailyNote/Journal/01 Daily/2026/12",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
@@ -623,7 +623,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/experience",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/process-patterns.html",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/72b46ff21aa1d682a0641b08ca6acd1b_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/7eba5554b178e01c66f600bcbbb4cf05_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/7be764e40e0e1eb6e14443879cb317e8_MD5.jpg",
