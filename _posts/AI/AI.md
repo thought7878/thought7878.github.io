@@ -157,6 +157,10 @@ Codex联动Obsidian，搭建超强知识库，手把手教程 用Codex+Obsidian 
 
 【发布MotionHarness：完全免费的全流程AI动效套件】 https://www.bilibili.com/video/BV1uUW36kEpC/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
+## TTS
+【免费、自然、还能商用：我现在用的 TTS 方案】 https://www.bilibili.com/video/BV1z8khzGEXF/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
+
+
 # 视频制作
 [AI时代的天才式创作：云南县城婚礼摄影师，靠 AI 震撼好莱坞！？](https://www.bilibili.com/video/BV1E45Q62EYx/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862)
 
@@ -181,6 +185,9 @@ codex跑ai漫剧一天三集！ai全自动实现漫剧制作自自由 个人自�
 
 [一句话生成高品质UI，产品感十足！ 自带前端代码，还能MCP接入Curso](https://v.douyin.com/vCb5ozqYGag/)
 [国产AI只能做Demo ? 来看Trae + Seed 2.0 能否完成复杂模块开发](https://v.douyin.com/KbsaE69wE_Q/)
+
+## 数据
+【开源又出狠活！一句话把视频填进 7 个平台，斩获 2.4k Stars——麦田】 https://www.bilibili.com/video/BV1XY13zEEcx/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
 ## 翻译
 [[AI 配音 全流程实战指南]]
