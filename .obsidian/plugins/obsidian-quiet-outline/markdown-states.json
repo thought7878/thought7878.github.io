@@ -49596,20 +49596,19 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/01_快速开始.md": {
-    "scroll": 0.11570247933884298,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 13,
+        "line": 39,
         "ch": 0
       },
       "to": {
-        "line": 13,
+        "line": 39,
         "ch": 0
       }
     },
     "expandedKeys": [
-      "item-1-0",
-      "item-2-0"
+      "item-1-0"
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/README.md": {
@@ -49645,14 +49644,14 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/02_制作SOP.md": {
-    "scroll": 0.6363636363636364,
+    "scroll": 22.301465002712966,
     "cursor": {
       "from": {
-        "line": 9,
+        "line": 39,
         "ch": 0
       },
       "to": {
-        "line": 9,
+        "line": 39,
         "ch": 0
       }
     },
@@ -49773,14 +49772,14 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/01_两段演示.md": {
-    "scroll": 6.389819587628866,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 21,
+        "line": 58,
         "ch": 0
       },
       "to": {
-        "line": 21,
+        "line": 58,
         "ch": 0
       }
     },
@@ -49789,19 +49788,20 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md": {
-    "scroll": 284.0574060949681,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 272,
-        "ch": 61
+        "line": 259,
+        "ch": 0
       },
       "to": {
-        "line": 272,
-        "ch": 61
+        "line": 259,
+        "ch": 0
       }
     },
     "expandedKeys": [
-      "item-1-0"
+      "item-1-0",
+      "item-2-9"
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/镜头剧本.template.md": {
@@ -49822,7 +49822,7 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md": {
-    "scroll": 0,
+    "scroll": 0.14049586776859505,
     "cursor": {
       "from": {
         "line": 15,
@@ -50517,22 +50517,23 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md": {
-    "scroll": 505.2117513020833,
+    "scroll": 9.083333333333334,
     "cursor": {
       "from": {
-        "line": 516,
-        "ch": 164
+        "line": 20,
+        "ch": 317
       },
       "to": {
-        "line": 516,
-        "ch": 164
+        "line": 20,
+        "ch": 317
       }
     },
     "expandedKeys": [
       "item-1-0",
       "item-3-9",
       "item-2-7",
-      "item-1-5"
+      "item-1-5",
+      "item-2-13"
     ]
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-05.md": {
@@ -50601,15 +50602,15 @@
     ]
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-08.md": {
-    "scroll": 23.759805411979325,
+    "scroll": 26.451171875,
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -50663,6 +50664,54 @@
     },
     "expandedKeys": [
       "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/05_完整过程源码.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 42,
+        "ch": 219
+      },
+      "to": {
+        "line": 42,
+        "ch": 219
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/04_连续MG正反过程.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-09.md": {
+    "scroll": 23.759805411979325,
+    "cursor": {
+      "from": {
+        "line": 30,
+        "ch": 6
+      },
+      "to": {
+        "line": 30,
+        "ch": 6
+      }
+    },
+    "expandedKeys": [
+      "item-1-1"
     ]
   }
 }
