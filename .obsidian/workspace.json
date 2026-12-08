@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-07.md",
+                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-08.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-07"
+              "title": "2026-12-08"
             }
           },
           {
@@ -373,7 +373,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/作者讲解.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -388,7 +388,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "使用手册_qoder"
+              "title": "作者讲解"
             }
           }
         ],
@@ -558,7 +558,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -585,12 +585,21 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "b3f2d3953c35f9d1",
+  "active": "63d221d1283494fa",
   "lastOpenFiles": [
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/DESIGN.template.md",
+    "_posts/AI/短视频/影视解说类/画面.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/作者讲解.md",
+    "_posts/AI/短视频/参考视频.md",
+    "_posts/AI/短视频/media/02ce39407cfe595081356724223ec13e_MD5.webp",
+    "_posts/AI/短视频/media",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-08.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-07.md",
     "DailyNote/Journal/01 Daily/2026/12/media",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-06.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/经验/卡片轮播开场.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/经验",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-05.md",
@@ -609,12 +618,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/动画/动画案例.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/设计：短剧详情页与动画.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/设计：12 套页面.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计.md",
-    "_posts/AI/短视频/影视解说类/教程/全网 150 万播放的 AI 动画，怎么做的？分享我的制作全流程.md",
-    "file:/Users/ll/.qoder-cn/plans/kindled-narrows-marten.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/05_文案检查_可选.md",
-    "file:/Volumes/outside/短视频制作/风格方案4_db_没有内容简介/风格提示词_全库.md",
-    "file:/Volumes/1T/第08期_ORCA/01_稿件/第08期_ORCA_逐字稿_初稿_v01.md",
     "DailyNote/Journal/01 Daily/2026/12",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
@@ -622,7 +625,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/experience",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/72b46ff21aa1d682a0641b08ca6acd1b_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/7eba5554b178e01c66f600bcbbb4cf05_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/7be764e40e0e1eb6e14443879cb317e8_MD5.jpg",
@@ -631,7 +633,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/5d0d6b26f17d0096815f68d907cc3267_MD5.svg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/9711d2e0eb8b67e93240b41f1138e300_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Remotion/media/10f77f92047e7454dbb42304e5a551ac_MD5.webp",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Remotion/media/3a8a6512c507c7990cedcae56a4a2e6e_MD5.webp",
     "_posts/读书笔记/兴趣/未命名.canvas",
     "_posts/读书笔记/兴趣/未命名 1.canvas",
     "未命名.canvas",

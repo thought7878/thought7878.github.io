@@ -1676,18 +1676,20 @@
     "expandedKeys": []
   },
   "_posts/AI/短视频/参考视频.md": {
-    "scroll": 0,
+    "scroll": 10.454427083333334,
     "cursor": {
       "from": {
-        "line": 6,
+        "line": 13,
         "ch": 0
       },
       "to": {
-        "line": 6,
+        "line": 13,
         "ch": 0
       }
     },
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-2-0"
+    ]
   },
   "_posts/AI/搞钱/视频生成工具.md": {
     "scroll": 0,
@@ -49785,19 +49787,20 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md": {
-    "scroll": 258.4147135416667,
+    "scroll": 172.39874739039666,
     "cursor": {
       "from": {
-        "line": 267,
+        "line": 255,
         "ch": 0
       },
       "to": {
-        "line": 267,
+        "line": 255,
         "ch": 0
       }
     },
     "expandedKeys": [
-      "item-1-0"
+      "item-1-0",
+      "item-2-9"
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/镜头剧本.template.md": {
@@ -49984,20 +49987,21 @@
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates/DESIGN.template.md": {
-    "scroll": 0,
+    "scroll": 374.4824675324675,
     "cursor": {
       "from": {
-        "line": 300,
+        "line": 314,
         "ch": 0
       },
       "to": {
-        "line": 300,
+        "line": 314,
         "ch": 0
       }
     },
     "expandedKeys": [
       "item-1-0",
-      "item-2-10"
+      "item-2-10",
+      "item-2-1"
     ]
   },
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/02_生图生视频提示词示例.md": {
@@ -50581,19 +50585,68 @@
     ]
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-07.md": {
-    "scroll": 23.759805411979325,
+    "scroll": 25.513671875,
     "cursor": {
       "from": {
-        "line": 43,
-        "ch": 46
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 43,
-        "ch": 46
+        "line": 31,
+        "ch": 0
       }
     },
     "expandedKeys": [
       "item-1-1"
+    ]
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-08.md": {
+    "scroll": 23.759805411979325,
+    "cursor": {
+      "from": {
+        "line": 30,
+        "ch": 6
+      },
+      "to": {
+        "line": 30,
+        "ch": 6
+      }
+    },
+    "expandedKeys": [
+      "item-1-1"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/作者讲解.md": {
+    "scroll": 4.317505315379163,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 0
+      },
+      "to": {
+        "line": 10,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-0"
+    ]
+  },
+  "_posts/AI/短视频/影视解说类/画面.md": {
+    "scroll": 24.231937984496124,
+    "cursor": {
+      "from": {
+        "line": 43,
+        "ch": 0
+      },
+      "to": {
+        "line": 43,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
     ]
   }
 }
