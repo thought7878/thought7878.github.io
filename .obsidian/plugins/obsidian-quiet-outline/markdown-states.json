@@ -48126,12 +48126,12 @@
     "scroll": 18.995747696669028,
     "cursor": {
       "from": {
-        "line": 33,
-        "ch": 3
+        "line": 34,
+        "ch": 26
       },
       "to": {
-        "line": 33,
-        "ch": 3
+        "line": 34,
+        "ch": 26
       }
     },
     "expandedKeys": [
@@ -50697,19 +50697,51 @@
     ]
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-09.md": {
-    "scroll": 23.759805411979325,
+    "scroll": 28.951171875,
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       }
     },
     "expandedKeys": [
       "item-1-1"
+    ]
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-10.md": {
+    "scroll": 23.759805411979325,
+    "cursor": {
+      "from": {
+        "line": 29,
+        "ch": 0
+      },
+      "to": {
+        "line": 29,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-1"
+    ]
+  },
+  "file:/Volumes/1T/第08期_ORCA/00_本期控制/制作大段表.md": {
+    "scroll": 214.15303666001788,
+    "cursor": {
+      "from": {
+        "line": 223,
+        "ch": 0
+      },
+      "to": {
+        "line": 223,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
     ]
   }
 }
