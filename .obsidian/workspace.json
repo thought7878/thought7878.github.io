@@ -414,9 +414,33 @@
               "icon": "lucide-file",
               "title": "制作大段表"
             }
+          },
+          {
+            "id": "08edc3bb4bc8e00d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/排版锁_统一排版提示词.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "排版锁_统一排版提示词"
+            }
           }
         ],
-        "currentTab": 16
+        "currentTab": 17
       }
     ],
     "direction": "vertical"
@@ -609,8 +633,9 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "ad002158f8c66db6",
+  "active": "08edc3bb4bc8e00d",
   "lastOpenFiles": [
+    "file:/Volumes/1T/第08期_ORCA/00_本期控制/制作大段表.md",
     "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-10.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-09.md",
@@ -638,7 +663,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
     "_posts/AI/短视频/影视解说类/画面.md",
-    "_posts/AI/短视频/参考视频.md",
     "_posts/AI/短视频/media/02ce39407cfe595081356724223ec13e_MD5.webp",
     "_posts/AI/短视频/media",
     "DailyNote/Journal/01 Daily/2026/12/media",
