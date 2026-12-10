@@ -390,105 +390,9 @@
               "icon": "lucide-file",
               "title": "2.分集 制作"
             }
-          },
-          {
-            "id": "ad002158f8c66db6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/Volumes/1T/第08期_ORCA/00_本期控制/制作大段表.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "制作大段表"
-            }
-          },
-          {
-            "id": "08edc3bb4bc8e00d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/排版锁_统一排版提示词.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "排版锁_统一排版提示词"
-            }
-          },
-          {
-            "id": "bf57c34ba3421157",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/风格提示词_全库.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "风格提示词_全库"
-            }
-          },
-          {
-            "id": "ed16fdbd691e847a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/说明文档.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "说明文档"
-            }
           }
         ],
-        "currentTab": 18
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
@@ -576,7 +480,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_posts/base/知识目录、路线图/知识目录/1.前端系统设计、前端架构/前端架构 实践/_SZ项目规划方案-答案.md",
+                "file": "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -586,11 +490,11 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "_SZ项目规划方案-答案 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
-            "id": "f5dde97a78656ae2",
+            "id": "3b6889312ead9aaa",
             "type": "leaf",
             "state": {
               "type": "quiet-outline",
@@ -625,32 +529,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_posts/AI/短视频/影视解说类/视频制作知识/脚本.md",
+                "file": "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
               "title": "出链"
-            }
-          },
-          {
-            "id": "2e4dd4dee4502ac8",
-            "type": "leaf",
-            "state": {
-              "type": "agent-hub-chat",
-              "state": {},
-              "icon": "bot",
-              "title": "DuoAI-Agent-hub"
-            }
-          },
-          {
-            "id": "67574208fb5ad7ed",
-            "type": "leaf",
-            "state": {
-              "type": "workbuddian-panel",
-              "state": {},
-              "icon": "workbuddian-pig",
-              "title": "Workbuddian Chat"
             }
           }
         ],
@@ -681,14 +565,16 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "bf57c34ba3421157",
+  "active": "3b6889312ead9aaa",
   "lastOpenFiles": [
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-10.md",
+    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
+    "未命名 2.base",
+    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/Agent使用说明.md",
+    "file:/Volumes/1T/第08期_ORCA/00_本期控制/制作大段表.md",
+    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/排版锁_统一排版提示词.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/说明文档.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/风格提示词_全库.md",
-    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/风格方案/排版锁_统一排版提示词.md",
-    "file:/Volumes/1T/第08期_ORCA/00_本期控制/制作大段表.md",
-    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
-    "DailyNote/Journal/01 Daily/2026/12/2026-12-10.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-09.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤.md",
@@ -707,8 +593,6 @@
     "_posts/AI/AI.md",
     "_posts/AI/短视频/影视解说类/需求分析/问题、需求.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/docs/03_目录与并行协作.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/README.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/作者讲解.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
     "_posts/AI/短视频/media/02ce39407cfe595081356724223ec13e_MD5.webp",
@@ -722,7 +606,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/templates",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/72b46ff21aa1d682a0641b08ca6acd1b_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/7eba5554b178e01c66f600bcbbb4cf05_MD5.jpg",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/7be764e40e0e1eb6e14443879cb317e8_MD5.jpg",
