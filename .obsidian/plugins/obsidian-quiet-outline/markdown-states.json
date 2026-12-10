@@ -50712,15 +50712,15 @@
     ]
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-10.md": {
-    "scroll": 23.759805411979325,
+    "scroll": 27.746263586956523,
     "cursor": {
       "from": {
-        "line": 37,
-        "ch": 28
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 37,
-        "ch": 28
+        "line": 53,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -50822,15 +50822,31 @@
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤2.md": {
     "cursor": {
       "from": {
-        "line": 19,
-        "ch": 6
+        "line": 1,
+        "ch": 0
       },
       "to": {
-        "line": 19,
-        "ch": 6
+        "line": 1,
+        "ch": 0
       }
     },
     "expandedKeys": [],
     "scroll": 0
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-11.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 38,
+        "ch": 25
+      },
+      "to": {
+        "line": 38,
+        "ch": 25
+      }
+    },
+    "scroll": 23.759805411979325
   }
 }
