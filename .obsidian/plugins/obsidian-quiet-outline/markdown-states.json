@@ -50839,12 +50839,28 @@
     ],
     "cursor": {
       "from": {
-        "line": 38,
-        "ch": 25
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 38,
-        "ch": 25
+        "line": 53,
+        "ch": 0
+      }
+    },
+    "scroll": 27.72452445652174
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-12.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 28,
+        "ch": 0
+      },
+      "to": {
+        "line": 28,
+        "ch": 0
       }
     },
     "scroll": 23.759805411979325
