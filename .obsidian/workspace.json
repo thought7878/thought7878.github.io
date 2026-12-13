@@ -373,7 +373,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/AI/短视频/影视解说类/实现流程/0.标题、封面.md",
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -388,11 +388,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "0.标题、封面"
+              "title": "短剧分类"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
@@ -529,7 +529,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-13.md",
+                "file": "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -538,7 +538,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -565,11 +565,14 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "b3f2d3953c35f9d1",
+  "active": "63d221d1283494fa",
   "lastOpenFiles": [
-    "DailyNote/Journal/01 Daily/2026/12/2026-12-12.md",
-    "DailyNote/Journal/01 Daily/2026/12/2026-12-13.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/分类.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/设计：12 套页面.md",
     "_posts/AI/短视频/影视解说类/实现流程/0.标题、封面.md",
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-13.md",
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-12.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤2.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-11.md",
     "file:/Users/ll/Desktop/资料/次数.md",
@@ -591,9 +594,6 @@
     "DailyNote/Journal/01 Daily/2026/12/2026-12-08.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/02_生图生视频提示词示例.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/04_连续MG正反过程.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/05_完整过程源码.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/examples/03_DESIGN填写示例.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/prompts/01_初始化与环境检查.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
     "_posts/AI/短视频/media/02ce39407cfe595081356724223ec13e_MD5.webp",
