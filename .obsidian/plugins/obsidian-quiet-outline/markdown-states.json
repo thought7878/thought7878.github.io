@@ -48252,12 +48252,12 @@
     "scroll": 26.401842664776755,
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 28
+        "line": 38,
+        "ch": 69
       },
       "to": {
-        "line": 30,
-        "ch": 28
+        "line": 38,
+        "ch": 69
       }
     },
     "expandedKeys": [
@@ -50852,6 +50852,22 @@
     "scroll": 27.72452445652174
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-12.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 31,
+        "ch": 0
+      },
+      "to": {
+        "line": 53,
+        "ch": 0
+      }
+    },
+    "scroll": 26.409505208333332
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-13.md": {
     "expandedKeys": [
       "item-1-1"
     ],
