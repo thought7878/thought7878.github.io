@@ -50938,15 +50938,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 30,
-        "ch": 6
+        "line": 53,
+        "ch": 0
       }
     },
-    "scroll": 23.759805411979325
+    "scroll": 27.452785326086957
   },
   "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计/visual.md": {
     "cursor": {
@@ -50971,5 +50971,37 @@
         "ch": 0
       }
     }
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计2/画面要求.md": {
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 45
+      },
+      "to": {
+        "line": 11,
+        "ch": 45
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-15.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 30,
+        "ch": 6
+      },
+      "to": {
+        "line": 30,
+        "ch": 6
+      }
+    },
+    "scroll": 23.759805411979325
   }
 }
