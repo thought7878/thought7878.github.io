@@ -51047,19 +51047,21 @@
       "item-1-0",
       "item-2-1",
       "item-2-5",
-      "item-2-9"
+      "item-2-9",
+      "item-2-12",
+      "item-2-20"
     ],
     "cursor": {
       "from": {
-        "line": 80,
-        "ch": 5
+        "line": 82,
+        "ch": 2
       },
       "to": {
-        "line": 80,
-        "ch": 5
+        "line": 82,
+        "ch": 8
       }
     },
-    "scroll": 61.413198333408005
+    "scroll": 67.88777384525783
   },
   "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/字体.md": {
     "expandedKeys": [
@@ -51068,14 +51070,14 @@
     ],
     "cursor": {
       "from": {
-        "line": 191,
-        "ch": 97
+        "line": 108,
+        "ch": 14
       },
       "to": {
-        "line": 191,
-        "ch": 97
+        "line": 108,
+        "ch": 14
       }
     },
-    "scroll": 0
+    "scroll": 101.23782945736434
   }
 }
