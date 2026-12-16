@@ -464,7 +464,86 @@
             }
           }
         ],
-        "currentTab": 18
+        "currentTab": 15
+      },
+      {
+        "id": "776a826be4df3938",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b6a077fbd5e9ad8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/画面要求.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "画面要求"
+            }
+          },
+          {
+            "id": "93c596bc8f430af1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/紫霄星的副本.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "紫霄星的副本"
+            }
+          },
+          {
+            "id": "00390a8fdad955c0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/紫霄星.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "紫霄星"
+            }
+          }
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -536,7 +615,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 253.52178955078125
+    "width": 253.52178955078125,
+    "collapsed": true
   },
   "right": {
     "id": "c697cfd0554083df",
@@ -610,7 +690,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -637,18 +717,19 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "0d4786e604bca4ae",
+  "active": "00390a8fdad955c0",
   "lastOpenFiles": [
-    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/画面要求.md",
-    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/字体.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/紫霄星.md",
+    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/画面要求.md",
+    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/紫霄星的副本.md",
+    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/字体.md",
     "_posts/English/每日记录（复习）.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-16.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-15.md",
     "_posts/tools/资源.md",
     "file:/Volumes/1T/第08期_ORCA 2/05_制作工程/分段/D02_是什么与为什么/开工任务.md",
     "_posts/AI/短视频/影视解说类/实现流程/0.标题、封面.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计2/画面要求.md",
     "file:/Users/ll/Desktop/资料/次数.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-14.md",
@@ -664,7 +745,6 @@
     "_posts/AI/短视频/影视解说类/需求分析/问题、需求.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤.md",
-    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "未命名 2.base",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
