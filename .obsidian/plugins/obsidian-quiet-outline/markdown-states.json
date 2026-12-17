@@ -48126,12 +48126,12 @@
     "scroll": 219.86328125,
     "cursor": {
       "from": {
-        "line": 266,
-        "ch": 51
+        "line": 231,
+        "ch": 119
       },
       "to": {
-        "line": 266,
-        "ch": 51
+        "line": 231,
+        "ch": 119
       }
     },
     "expandedKeys": [
@@ -51142,15 +51142,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 43,
-        "ch": 46
+        "line": 53,
+        "ch": 0
       },
       "to": {
-        "line": 43,
-        "ch": 46
+        "line": 31,
+        "ch": 0
       }
     },
-    "scroll": 33.568560311284045
+    "scroll": 21.217447916666668
   },
   "file:/Users/ll/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.user_skills/shuju-episode-video/SKILL.md": {
     "expandedKeys": [
@@ -51197,5 +51197,21 @@
         "ch": 0
       }
     }
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-18.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 29,
+        "ch": 0
+      },
+      "to": {
+        "line": 29,
+        "ch": 0
+      }
+    },
+    "scroll": 23.759805411979325
   }
 }
