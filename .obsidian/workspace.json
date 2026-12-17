@@ -440,6 +440,30 @@
             }
           },
           {
+            "id": "ea370443b3e17e16",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "单剧详情页_生成提示词"
+            }
+          },
+          {
             "id": "0d4786e604bca4ae",
             "type": "leaf",
             "state": {
@@ -464,7 +488,7 @@
             }
           }
         ],
-        "currentTab": 15
+        "currentTab": 18
       },
       {
         "id": "776a826be4df3938",
@@ -717,12 +741,13 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "63d221d1283494fa",
+  "active": "ea370443b3e17e16",
   "lastOpenFiles": [
+    "DailyNote/Journal/01 Daily/2026-12-17.md",
+    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/画面要求.md",
+    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/2.爱情类/BA_玫瑰奶霜.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/紫霄星.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md",
-    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/画面要求.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/紫霄星的副本.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/字体.md",
     "_posts/English/每日记录（复习）.md",
@@ -744,7 +769,6 @@
     "DailyNote/Journal/01 Daily/2026/12/2026-12-11.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-10.md",
     "_posts/AI/短视频/影视解说类/需求分析/问题、需求.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/使用手册_qoder.md",
     "未命名 2.base",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",

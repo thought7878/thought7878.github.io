@@ -50917,16 +50917,16 @@
   "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/短剧分类.md": {
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 46
+        "line": 60,
+        "ch": 0
       },
       "to": {
-        "line": 30,
-        "ch": 46
+        "line": 60,
+        "ch": 0
       }
     },
     "expandedKeys": [],
-    "scroll": 22.738660524450744
+    "scroll": 36.433222169286964
   },
   "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计/分类.md": {
     "expandedKeys": [],
@@ -51010,15 +51010,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 20,
-        "ch": 7
+        "line": 2,
+        "ch": 2
       },
       "to": {
-        "line": 20,
-        "ch": 7
+        "line": 2,
+        "ch": 8
       }
     },
-    "scroll": 3.1906976744186046
+    "scroll": 0
   },
   "file:/Volumes/1T/第08期_ORCA 2/05_制作工程/分段/D02_是什么与为什么/开工任务.md": {
     "expandedKeys": [
@@ -51109,14 +51109,31 @@
     ],
     "cursor": {
       "from": {
-        "line": 139,
-        "ch": 14
+        "line": 134,
+        "ch": 23
       },
       "to": {
-        "line": 139,
-        "ch": 14
+        "line": 134,
+        "ch": 23
       }
     },
     "scroll": 124.42018850714503
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1"
+    ],
+    "scroll": 80.50979836168872,
+    "cursor": {
+      "from": {
+        "line": 87,
+        "ch": 58
+      },
+      "to": {
+        "line": 87,
+        "ch": 58
+      }
+    }
   }
 }
