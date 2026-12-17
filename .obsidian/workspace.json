@@ -541,9 +541,33 @@
               "icon": "lucide-file",
               "title": "BA_玫瑰奶霜"
             }
+          },
+          {
+            "id": "b2103251ce781e18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.user_skills/shuju-episode-video/SKILL.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "SKILL"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -717,10 +741,11 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "3d71fb04241bf543",
+  "active": "ea370443b3e17e16",
   "lastOpenFiles": [
-    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md",
+    "file:/Users/ll/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.user_skills/shuju-episode-video/SKILL.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/2.爱情类/BA_玫瑰奶霜.md",
+    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md",
     "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/字体.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-17.md",
@@ -744,7 +769,6 @@
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/分类.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/设计：12 套页面.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-12.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/步骤2.md",
     "未命名 2.base",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
