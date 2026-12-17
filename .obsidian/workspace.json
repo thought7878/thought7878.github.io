@@ -639,8 +639,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 253.52178955078125,
-    "collapsed": true
+    "width": 253.52178955078125
   },
   "right": {
     "id": "c697cfd0554083df",
@@ -714,7 +713,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -741,12 +740,14 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "b3f2d3953c35f9d1",
+  "active": "ea370443b3e17e16",
   "lastOpenFiles": [
+    "_posts/AI/短视频/影视解说类/实现流程/技能、提示词/原稿生成提示词.md",
+    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
+    "file:/Users/ll/Desktop/资料/视频博主/0.数据/2026-12-07到2026-12-13_原稿.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md",
     "file:/Users/ll/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.user_skills/shuju-episode-video/SKILL.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/2.爱情类/BA_玫瑰奶霜.md",
-    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/字体.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-17.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-16.md",
@@ -767,8 +768,6 @@
     "DailyNote/Journal/01 Daily/2026/12/2026-12-13.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计/分类.md",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/分类.md",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/设计/设计：12 套页面.md",
-    "DailyNote/Journal/01 Daily/2026/12/2026-12-12.md",
     "未命名 2.base",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
