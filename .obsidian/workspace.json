@@ -462,9 +462,33 @@
               "icon": "lucide-file",
               "title": "2.分集 制作"
             }
+          },
+          {
+            "id": "9f8cd48a6f53ee01",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/refs/2026-01_讲解_10部高分热门短剧/2026-01_讲解_10部高分热门短剧.breakdown.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2026-01_讲解_10部高分热门短剧.breakdown"
+            }
           }
         ],
-        "currentTab": 18
+        "currentTab": 19
       }
     ],
     "direction": "vertical"
@@ -637,11 +661,11 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "ea370443b3e17e16",
+  "active": "9f8cd48a6f53ee01",
   "lastOpenFiles": [
+    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-18.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-17.md",
-    "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "_posts/AI/短视频/影视解说类/实现流程/技能、提示词/原稿生成提示词.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数据/2026-12-07到2026-12-13_原稿.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md",
