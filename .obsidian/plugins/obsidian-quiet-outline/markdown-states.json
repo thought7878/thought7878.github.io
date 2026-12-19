@@ -51218,7 +51218,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 2.5416666666666665,
+    "scroll": 2.9583333333333335,
     "cursor": {
       "from": {
         "line": 12,
@@ -51249,15 +51249,15 @@
       "item-1-0",
       "item-2-2"
     ],
-    "scroll": 47.130403968816445,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 52,
-        "ch": 0
+        "line": 10,
+        "ch": 24
       },
       "to": {
-        "line": 52,
-        "ch": 0
+        "line": 10,
+        "ch": 24
       }
     }
   },
@@ -51293,5 +51293,22 @@
       }
     },
     "scroll": 23.759805411979325
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧1_db/DESIGN.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2"
+    ],
+    "cursor": {
+      "from": {
+        "line": 57,
+        "ch": 79
+      },
+      "to": {
+        "line": 57,
+        "ch": 79
+      }
+    },
+    "scroll": 0
   }
 }
