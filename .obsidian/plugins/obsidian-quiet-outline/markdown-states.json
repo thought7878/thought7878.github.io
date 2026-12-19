@@ -51204,15 +51204,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 29,
+        "line": 31,
         "ch": 0
       },
       "to": {
-        "line": 29,
+        "line": 53,
         "ch": 0
       }
     },
-    "scroll": 23.759805411979325
+    "scroll": 28.826171875
   },
   "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/refs/2026-01_讲解_10部高分热门短剧/2026-01_讲解_10部高分热门短剧.breakdown.md": {
     "expandedKeys": [
@@ -51243,5 +51243,55 @@
       }
     },
     "scroll": 0
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧_qoder/04_制作/DESIGN.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2"
+    ],
+    "scroll": 47.130403968816445,
+    "cursor": {
+      "from": {
+        "line": 52,
+        "ch": 0
+      },
+      "to": {
+        "line": 52,
+        "ch": 0
+      }
+    }
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧_qoder/04_制作/work/REDESIGN-ref2026-01.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-3"
+    ],
+    "cursor": {
+      "from": {
+        "line": 44,
+        "ch": 20
+      },
+      "to": {
+        "line": 44,
+        "ch": 20
+      }
+    },
+    "scroll": 9.94552961727807
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-19.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 30,
+        "ch": 6
+      },
+      "to": {
+        "line": 30,
+        "ch": 6
+      }
+    },
+    "scroll": 23.759805411979325
   }
 }
