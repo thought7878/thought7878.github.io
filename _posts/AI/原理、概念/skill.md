@@ -1,5 +1,6 @@
 【保姆级Skill通关指南，系统了解Skill是什么，让Agent再好用百倍！】 https://www.bilibili.com/video/BV1QuJ16aEhy/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
+【如何做出属于自己的Skill，草履虫喂饭级教程】 https://www.bilibili.com/video/BV1Gv7V6BEjL/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
 ## 为什么使用skill？skill 的作用
 【00:53】
@@ -31,4 +32,13 @@
 ![[_posts/AI/原理、概念/media/7d00b7e0338fe59c937ce43dea54dccf_MD5.jpeg]]
 
 - 使用AI时反复出现的痛点：长任务，AI遗忘此前的进度与标准。`planning with files`
+
+## 实践
+【11:41】
+
+### 哪里找skill
+
+
+### 如何部署、调用skill
+
 
