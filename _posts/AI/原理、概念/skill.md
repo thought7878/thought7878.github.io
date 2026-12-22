@@ -10,3 +10,16 @@
 ## 什么是skill？为什么skill能做到上面的亮点？
 【01:15】
 
+【02:30】
+![[_posts/AI/原理、概念/media/5192104b80f668df88a5eeb7e7076220_MD5.jpeg]]
+
+![[_posts/AI/原理、概念/media/d5c95c9665b1b2cc902c1e1263296f36_MD5.jpeg]]
+
+## skill的组成结构
+【03:07】
+
+
+## 安装的skill的副作用
+【08:04】
+
+
