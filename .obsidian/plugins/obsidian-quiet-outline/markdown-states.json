@@ -51320,30 +51320,46 @@
     ],
     "cursor": {
       "from": {
-        "line": 28,
+        "line": 31,
         "ch": 0
       },
       "to": {
-        "line": 28,
+        "line": 53,
         "ch": 0
       }
     },
-    "scroll": 23.759805411979325
+    "scroll": 27.202785326086957
   },
   "_posts/AI/原理、概念/skill.md": {
     "cursor": {
       "from": {
-        "line": 9,
-        "ch": 0
+        "line": 19,
+        "ch": 6
       },
       "to": {
-        "line": 9,
-        "ch": 0
+        "line": 19,
+        "ch": 1
       }
     },
     "expandedKeys": [
       "item-2-5"
     ],
-    "scroll": 0
+    "scroll": 16.695583858345042
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-23.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 30,
+        "ch": 6
+      },
+      "to": {
+        "line": 30,
+        "ch": 6
+      }
+    },
+    "scroll": 23.759805411979325
   }
 }
