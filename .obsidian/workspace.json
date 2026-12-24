@@ -469,7 +469,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/AI/原理、概念/skill 短视频教程.md",
+                "file": "_posts/AI/原理、概念/Skill/skill 短视频教程.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -517,7 +517,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/AI/原理、概念/Skill/agentskills.io/skill 概述.md",
+                "file": "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/2.最佳实践.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -532,7 +532,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "skill 概述"
+              "title": "2.最佳实践"
             }
           }
         ],
@@ -709,11 +709,15 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "3b6889312ead9aaa",
+  "active": "af6113bb2dace59e",
   "lastOpenFiles": [
+    "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/1.快速入门.md",
+    "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/2.最佳实践.md",
+    "_posts/AI/原理、概念/Skill/agentskills.io/2.规范.md",
+    "_posts/AI/原理、概念/Skill/agentskills.io/创作技能",
+    "_posts/AI/原理、概念/Skill/agentskills.io/1.skill 概述.md",
     "_posts/AI/原理、概念/Skill/agentskills.io",
-    "_posts/AI/原理、概念/skill 短视频教程.md",
-    "_posts/AI/原理、概念/Skill/agentskills.io/skill 概述.md",
+    "_posts/AI/原理、概念/Skill/skill 短视频教程.md",
     "_posts/AI/原理、概念/Skill",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/references/script.md",
     "_posts/读书笔记/男女.md",
@@ -742,8 +746,6 @@
     "_posts/AI/短视频/影视解说类/实现流程/2.分集 制作.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-17.md",
     "_posts/AI/短视频/影视解说类/实现流程/技能、提示词/原稿生成提示词.md",
-    "file:/Users/ll/Desktop/资料/视频博主/0.数据/2026-12-07到2026-12-13_原稿.md",
-    "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md",
     "未命名 2.base",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/877e3d0981750506148a05163faa79d0_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/media/348c691f6f25b14ae2c8754d838e92f0_MD5.webp",
@@ -755,8 +757,6 @@
     "DailyNote/Journal/01 Daily/2026/12",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media/374602b49ea63932a335e686c09b8f3a_MD5.webp",
     "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/media",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录/prompts",
-    "_posts/AI/短视频/影视解说类/视频制作知识/Table-VideoSOP/实践记录",
     "_posts/读书笔记/兴趣/未命名.canvas",
     "_posts/读书笔记/兴趣/未命名 1.canvas",
     "未命名.canvas",

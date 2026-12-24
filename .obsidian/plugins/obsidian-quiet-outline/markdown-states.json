@@ -51479,15 +51479,80 @@
   "_posts/AI/原理、概念/Skill/agentskills.io/skill 概述.md": {
     "cursor": {
       "from": {
-        "line": 63,
+        "line": 66,
+        "ch": 242
+      },
+      "to": {
+        "line": 66,
+        "ch": 242
+      }
+    },
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "_posts/AI/原理、概念/Skill/agentskills.io/未命名.md": {
+    "expandedKeys": []
+  },
+  "_posts/AI/原理、概念/Skill/agentskills.io/2.规范.md": {
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 14
+      },
+      "to": {
+        "line": 11,
+        "ch": 14
+      }
+    },
+    "expandedKeys": [
+      "item-2-1",
+      "item-3-2",
+      "item-2-10"
+    ],
+    "scroll": 0
+  },
+  "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/未命名.md": {
+    "expandedKeys": []
+  },
+  "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/1..md": {
+    "cursor": {
+      "from": {
+        "line": 0,
         "ch": 0
       },
       "to": {
-        "line": 63,
+        "line": 0,
+        "ch": 0
+      }
+    }
+  },
+  "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/1.快速入门.md": {
+    "cursor": {
+      "from": {
+        "line": 84,
+        "ch": 0
+      },
+      "to": {
+        "line": 84,
         "ch": 0
       }
     },
     "expandedKeys": [],
-    "scroll": 33.302951388888886
+    "scroll": 0
+  },
+  "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/2.最佳实践.md": {
+    "cursor": {
+      "from": {
+        "line": 256,
+        "ch": 306
+      },
+      "to": {
+        "line": 256,
+        "ch": 306
+      }
+    },
+    "expandedKeys": [
+      "item-2-0"
+    ]
   }
 }
