@@ -51352,15 +51352,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 30,
-        "ch": 6
+        "line": 53,
+        "ch": 0
       }
     },
-    "scroll": 23.759805411979325
+    "scroll": 29.347005208333332
   },
   "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧1_db/script/OUTLINE.md": {
     "expandedKeys": [
@@ -51386,12 +51386,12 @@
     "scroll": 22.279974591075113,
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 6
+        "line": 28,
+        "ch": 8
       },
       "to": {
-        "line": 30,
-        "ch": 6
+        "line": 28,
+        "ch": 8
       }
     }
   },
@@ -51425,5 +51425,21 @@
       }
     },
     "scroll": 99.25478166726813
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-24.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 28,
+        "ch": 0
+      },
+      "to": {
+        "line": 28,
+        "ch": 0
+      }
+    },
+    "scroll": 23.759805411979325
   }
 }
