@@ -1,3 +1,8 @@
+【Matt Pocock 演讲：教你制作一个优秀的 skills丨如何分辨 skills 的好坏 与 /writing-for-agents 的设计】 https://www.bilibili.com/video/BV1yuxg6TE74/?p=2&share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
+
+
+
+# 
 【保姆级Skill通关指南，系统了解Skill是什么，让Agent再好用百倍！】 https://www.bilibili.com/video/BV1QuJ16aEhy/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
 【如何做出属于自己的Skill，草履虫喂饭级教程】 https://www.bilibili.com/video/BV1Gv7V6BEjL/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
