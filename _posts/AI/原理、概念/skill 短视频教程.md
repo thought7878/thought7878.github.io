@@ -1,5 +1,9 @@
 【Matt Pocock 演讲：教你制作一个优秀的 skills丨如何分辨 skills 的好坏 与 /writing-for-agents 的设计】 https://www.bilibili.com/video/BV1yuxg6TE74/?p=2&share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
+【Mattpocock/Skills 全流程实战，详讲每个技能细节】 https://www.bilibili.com/video/BV1kTnr63EKa/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
+
+【非技术人最该学：四步把 SOP 变成 Agent 工作流】 https://www.bilibili.com/video/BV1DXbA6vEnZ/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
+
 
 
 # 
