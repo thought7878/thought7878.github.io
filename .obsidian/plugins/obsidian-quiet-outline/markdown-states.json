@@ -51606,12 +51606,12 @@
   "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/4.评估技能.md": {
     "cursor": {
       "from": {
-        "line": 15,
-        "ch": 46
+        "line": 78,
+        "ch": 16
       },
       "to": {
-        "line": 15,
-        "ch": 46
+        "line": 78,
+        "ch": 16
       }
     },
     "expandedKeys": [
@@ -51619,7 +51619,7 @@
       "item-2-6",
       "item-2-11"
     ],
-    "scroll": 5
+    "scroll": 69.0244006849315
   },
   "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/5.使用Script.md": {
     "cursor": {
@@ -51684,5 +51684,34 @@
       }
     },
     "scroll": 23.759805411979325
+  },
+  "_posts/AI/原理、概念/Skill/skill 短视频教程.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 80
+      },
+      "to": {
+        "line": 0,
+        "ch": 80
+      }
+    }
+  },
+  "_posts/AI/原理、概念/Skill/skill 教程.md": {
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 5
+      },
+      "to": {
+        "line": 6,
+        "ch": 5
+      }
+    },
+    "expandedKeys": []
   }
 }

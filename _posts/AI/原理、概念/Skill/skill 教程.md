@@ -4,6 +4,9 @@
 
 【非技术人最该学：四步把 SOP 变成 Agent 工作流】 https://www.bilibili.com/video/BV1DXbA6vEnZ/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
+# 吴恩达
+【【中英双语】吴恩达Agent Skills：用技能文件夹扩展Claude智能体｜2026中文重制】 https://www.bilibili.com/video/BV1CFuY69Efd/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
+
 
 
 # 
