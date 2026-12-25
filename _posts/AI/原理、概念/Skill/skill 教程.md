@@ -5,7 +5,7 @@
 【非技术人最该学：四步把 SOP 变成 Agent 工作流】 https://www.bilibili.com/video/BV1DXbA6vEnZ/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
 
 # 吴恩达
-[[Agent Skills - 吴恩达]]
+[[Agent Skills - 吴恩达2]]
 
 
 

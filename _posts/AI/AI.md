@@ -45,6 +45,11 @@ Token、上下文、MCP、函数调用、Agent、Skill等。
 
 参考：[[Agent、Skill、Harness啥意思？一次性讲明白AI技术名词！]]
 
+# 课程
+【『吴恩达』原声【国语版】《人人都能懂的AI：零基础通识课》】 https://www.bilibili.com/video/BV1RUySzZEja/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862
+
+
+
 # 趋势、行业观察
 
 【AI赛道要怎么选：未来每家公司都会拥有自己模型，软件公司99%会消失】 https://www.bilibili.com/video/BV1UxgA6EEqy/?share_source=copy_web&vd_source=9c1e19a73fa7bd23bb37aa8d7467d862

@@ -8757,19 +8757,19 @@
     "expandedKeys": []
   },
   "_posts/AI/AI.md": {
-    "scroll": 164.57942708333334,
+    "scroll": 32.4625,
     "cursor": {
       "from": {
-        "line": 187,
+        "line": 51,
         "ch": 0
       },
       "to": {
-        "line": 187,
+        "line": 51,
         "ch": 0
       }
     },
     "expandedKeys": [
-      "item-1-15"
+      "item-1-16"
     ]
   },
   "DailyNote/Journal/01 Daily/2026/01/2026-01-19.md": {
@@ -51715,25 +51715,49 @@
     "expandedKeys": []
   },
   "_posts/AI/原理、概念/Skill/skill 吴恩达/未命名.md": {
-    "expandedKeys": []
+    "expandedKeys": [],
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 7
+      },
+      "to": {
+        "line": 0,
+        "ch": 7
+      }
+    }
   },
   "_posts/AI/原理、概念/Skill/skill 吴恩达/Agent Skills - 吴恩达.md": {
     "cursor": {
       "from": {
-        "line": 30,
+        "line": 6,
         "ch": 0
       },
       "to": {
-        "line": 30,
+        "line": 6,
         "ch": 0
       }
     },
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "_posts/AI/原理、概念/Skill/skill 吴恩达/Agent Skills - 吴恩达2.md": {
     "expandedKeys": [
       "item-1-0",
       "item-1-4",
       "item-1-11",
       "item-1-18"
     ],
-    "scroll": 12.430900070871722
+    "cursor": {
+      "from": {
+        "line": 35,
+        "ch": 9
+      },
+      "to": {
+        "line": 35,
+        "ch": 9
+      }
+    },
+    "scroll": 0
   }
 }
