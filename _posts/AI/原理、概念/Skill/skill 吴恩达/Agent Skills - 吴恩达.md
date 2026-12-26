@@ -34,3 +34,6 @@ MCP 把我们需要的所有底层工具都带进来了；Skill 就是一套指�
 ### Skill 对比 子Agent
 
 有一个`主agent`可以创建`子agent`，这些**子agent能够向父agent汇报信息**。**子agent的价值**是，**拥有一个隔离的上下文、细粒度的权限、并行执行任务的能力**。
+
+![[_posts/AI/原理、概念/Skill/skill 吴恩达/media/fb087f3965ff893048e83dde369069b6_MD5.webp]]
+
