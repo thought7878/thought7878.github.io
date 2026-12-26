@@ -37,3 +37,8 @@ MCP 把我们需要的所有底层工具都带进来了；Skill 就是一套指�
 
 ![[_posts/AI/原理、概念/Skill/skill 吴恩达/media/fb087f3965ff893048e83dde369069b6_MD5.webp]]
 
+
+## 06 创建自定义Skill
+
+
+
