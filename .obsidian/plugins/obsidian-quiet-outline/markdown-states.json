@@ -51675,15 +51675,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 6
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 30,
-        "ch": 6
+        "line": 53,
+        "ch": 0
       }
     },
-    "scroll": 23.759805411979325
+    "scroll": 20.541501976284586
   },
   "_posts/AI/原理、概念/Skill/skill 短视频教程.md": {
     "expandedKeys": [
@@ -51730,16 +51730,16 @@
   "_posts/AI/原理、概念/Skill/skill 吴恩达/Agent Skills - 吴恩达.md": {
     "cursor": {
       "from": {
-        "line": 6,
+        "line": 25,
         "ch": 0
       },
       "to": {
-        "line": 6,
+        "line": 25,
         "ch": 0
       }
     },
     "expandedKeys": [],
-    "scroll": 0
+    "scroll": 10.020552799433027
   },
   "_posts/AI/原理、概念/Skill/skill 吴恩达/Agent Skills - 吴恩达2.md": {
     "expandedKeys": [
@@ -51759,5 +51759,21 @@
       }
     },
     "scroll": 0
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-26.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 29,
+        "ch": 0
+      },
+      "to": {
+        "line": 29,
+        "ch": 0
+      }
+    },
+    "scroll": 23.759805411979325
   }
 }
