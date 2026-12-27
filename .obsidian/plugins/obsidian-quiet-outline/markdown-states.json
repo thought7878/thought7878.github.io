@@ -51797,20 +51797,21 @@
   },
   "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/SKILL.md": {
     "expandedKeys": [
-      "item-2-3",
-      "item-1-2"
+      "item-1-0",
+      "item-1-5",
+      "item-2-6"
     ],
     "cursor": {
       "from": {
-        "line": 69,
+        "line": 83,
         "ch": 0
       },
       "to": {
-        "line": 69,
+        "line": 83,
         "ch": 0
       }
     },
-    "scroll": 26.22265625
+    "scroll": 67.76985677083333
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md": {
     "expandedKeys": [
@@ -51865,12 +51866,12 @@
     "expandedKeys": [],
     "cursor": {
       "from": {
-        "line": 1,
-        "ch": 105
+        "line": 7,
+        "ch": 7
       },
       "to": {
-        "line": 1,
-        "ch": 66
+        "line": 7,
+        "ch": 7
       }
     },
     "scroll": 0
@@ -51887,6 +51888,35 @@
       }
     },
     "expandedKeys": [],
+    "scroll": 0
+  },
+  "2 生成原稿.md": {
+    "expandedKeys": [],
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    }
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/2 生成原稿.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "cursor": {
+      "from": {
+        "line": 73,
+        "ch": 8
+      },
+      "to": {
+        "line": 73,
+        "ch": 8
+      }
+    },
     "scroll": 0
   }
 }
