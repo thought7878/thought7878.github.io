@@ -6,7 +6,7 @@
       {
         "id": "a4fd01e385f78a05",
         "type": "tabs",
-        "dimension": 77.20848056537103,
+        "dimension": 57.42049469964664,
         "children": [
           {
             "id": "148c6846560e64c4",
@@ -62,7 +62,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md",
+                "file": "DailyNote/Journal/01 Daily/2026/12/2026-12-28.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -79,7 +79,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-27"
+              "title": "2026-12-28"
             }
           },
           {
@@ -656,7 +656,7 @@
       {
         "id": "056c45c3f10a2786",
         "type": "tabs",
-        "dimension": 22.791519434628977,
+        "dimension": 42.579505300353354,
         "children": [
           {
             "id": "f274d4141c70de2d",
@@ -883,7 +883,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -910,10 +910,12 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "4330cd20c0052496",
+  "active": "f274d4141c70de2d",
   "lastOpenFiles": [
-    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/references/script.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/SKILL.md",
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-28.md",
+    "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md",
+    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/references/script.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/references/voice.md",
     "file:/Users/ll/Desktop/资料/视频博主/稿件、配音、参考/参考/详情页静态设计_竖屏/单剧详情页_生成提示词.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/references/workflow.md",
@@ -934,14 +936,12 @@
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧1_db/DESIGN.md",
     "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/2.最佳实践.md",
     "_posts/AI/原理、概念/Skill/agentskills.io/创作技能/3.优化描述.md",
-    "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-26.md",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/fb087f3965ff893048e83dde369069b6_MD5.webp",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/d7b3cd6b7dbcd4ce544bf33d2d588c36_MD5.webp",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/62da78891f4fccc2d2ed671ff8fcd28c_MD5.webp",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-25.md",
-    "_posts/AI/原理、概念/Skill/skill 吴恩达/Agent Skills - 吴恩达2.md",
     "_posts/AI/原理、概念/Skill/skill 吴恩达",
     "_posts/AI/原理、概念/Skill/agentskills.io/创作技能",
     "_posts/AI/原理、概念/Skill/agentskills.io",
