@@ -51384,15 +51384,15 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 37.1122480620155,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 42,
-        "ch": 109
+        "line": 43,
+        "ch": 0
       },
       "to": {
-        "line": 42,
-        "ch": 109
+        "line": 43,
+        "ch": 0
       }
     }
   },
@@ -51786,32 +51786,33 @@
     "cursor": {
       "from": {
         "line": 80,
-        "ch": 112
+        "ch": 111
       },
       "to": {
         "line": 80,
-        "ch": 112
+        "ch": 111
       }
     },
-    "scroll": 72.72696868349043
+    "scroll": 72.64913347522044
   },
   "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/SKILL.md": {
     "expandedKeys": [
       "item-1-0",
       "item-1-6",
-      "item-2-7"
+      "item-2-7",
+      "item-2-12"
     ],
     "cursor": {
       "from": {
-        "line": 107,
-        "ch": 0
+        "line": 189,
+        "ch": 3
       },
       "to": {
-        "line": 107,
-        "ch": 0
+        "line": 189,
+        "ch": 3
       }
     },
-    "scroll": 90.81119791666667
+    "scroll": 167.6953125
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md": {
     "expandedKeys": [
@@ -51939,15 +51940,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 42,
-        "ch": 81
+        "line": 11,
+        "ch": 124
       },
       "to": {
-        "line": 42,
-        "ch": 81
+        "line": 11,
+        "ch": 2
       }
     },
-    "scroll": 0
+    "scroll": 0.5573770491803278
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-28.md": {
     "expandedKeys": [
@@ -51955,15 +51956,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 27,
-        "ch": 4
+        "line": 31,
+        "ch": 0
       },
       "to": {
-        "line": 27,
-        "ch": 4
+        "line": 53,
+        "ch": 0
       }
     },
-    "scroll": 22.88415931894193
+    "scroll": 26.555338541666668
   },
   "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/references/compliance.md": {
     "expandedKeys": [
@@ -51977,6 +51978,38 @@
       "to": {
         "line": 11,
         "ch": 65
+      }
+    },
+    "scroll": 0
+  },
+  "DailyNote/Journal/01 Daily/2026/12/2026-12-29.md": {
+    "expandedKeys": [
+      "item-1-1"
+    ],
+    "cursor": {
+      "from": {
+        "line": 40,
+        "ch": 25
+      },
+      "to": {
+        "line": 40,
+        "ch": 25
+      }
+    },
+    "scroll": 33.498832684824905
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧2_db/script/OUTLINE.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
       }
     },
     "scroll": 0
