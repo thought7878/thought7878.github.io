@@ -51811,7 +51811,7 @@
         "ch": 22
       }
     },
-    "scroll": 107.99845679012346
+    "scroll": 93.75510204081633
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md": {
     "expandedKeys": [
@@ -51939,15 +51939,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 36,
-        "ch": 89
+        "line": 41,
+        "ch": 65
       },
       "to": {
-        "line": 36,
-        "ch": 89
+        "line": 41,
+        "ch": 65
       }
     },
-    "scroll": 5.891927083333333
+    "scroll": 29.374028926924776
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-28.md": {
     "expandedKeys": [
@@ -52012,5 +52012,21 @@
       }
     },
     "scroll": 0
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/3 生成配音.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "cursor": {
+      "from": {
+        "line": 182,
+        "ch": 42
+      },
+      "to": {
+        "line": 182,
+        "ch": 42
+      }
+    },
+    "scroll": 203.50651041666666
   }
 }
