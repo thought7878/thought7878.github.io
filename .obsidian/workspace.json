@@ -685,6 +685,32 @@
             }
           },
           {
+            "id": "961b7fcebc1500eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/4.1 设计每部剧的背景和动画.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "4.1 设计每部剧的背景和动画"
+            }
+          },
+          {
             "id": "1ba82ec556fac16c",
             "type": "leaf",
             "state": {
@@ -964,8 +990,9 @@
   },
   "active": "f274d4141c70de2d",
   "lastOpenFiles": [
-    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/单剧详情页_生成提示词.md",
+    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/4.1 设计每部剧的背景和动画.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/SKILL.md",
+    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/单剧详情页_生成提示词.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/3 生成配音.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/2 生成原稿.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/01.稿件/原稿.md",
@@ -989,7 +1016,6 @@
     "_posts/AI/短视频/影视解说类/需求分析/问题、需求.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/进度.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/进度.md",
-    "_posts/AI/原理、概念/Skill/skill 教程.md",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/fb087f3965ff893048e83dde369069b6_MD5.webp",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/d7b3cd6b7dbcd4ce544bf33d2d588c36_MD5.webp",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/62da78891f4fccc2d2ed671ff8fcd28c_MD5.webp",

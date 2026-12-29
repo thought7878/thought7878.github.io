@@ -51804,15 +51804,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 134,
-        "ch": 180
+        "line": 135,
+        "ch": 0
       },
       "to": {
-        "line": 134,
-        "ch": 180
+        "line": 135,
+        "ch": 0
       }
     },
-    "scroll": 122.6793711291091
+    "scroll": 126.61962316176471
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md": {
     "expandedKeys": [
@@ -52046,5 +52046,21 @@
       }
     },
     "scroll": 200.28139239560767
+  },
+  "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/4.1 设计每部剧的背景和动画.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "cursor": {
+      "from": {
+        "line": 167,
+        "ch": 25
+      },
+      "to": {
+        "line": 167,
+        "ch": 25
+      }
+    },
+    "scroll": 201.7343839164216
   }
 }
