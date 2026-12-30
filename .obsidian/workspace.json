@@ -6,7 +6,7 @@
       {
         "id": "a4fd01e385f78a05",
         "type": "tabs",
-        "dimension": 25.37577365163572,
+        "dimension": 39.52254641909814,
         "children": [
           {
             "id": "148c6846560e64c4",
@@ -17,7 +17,9 @@
                 "file": "_posts/methods/常看的.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -650,13 +652,12 @@
               "title": "单剧详情页_生成提示词"
             }
           }
-        ],
-        "currentTab": 22
+        ]
       },
       {
         "id": "056c45c3f10a2786",
         "type": "tabs",
-        "dimension": 74.62422634836427,
+        "dimension": 60.47745358090185,
         "children": [
           {
             "id": "f274d4141c70de2d",
@@ -1042,8 +1043,10 @@
   },
   "active": "f274d4141c70de2d",
   "lastOpenFiles": [
-    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/记录.md",
+    "_posts/methods/常看的.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/SKILL.md",
+    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/3 生成配音.md",
+    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/记录.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/4.1 设计每部剧的背景和动画.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧1_db/work/REDESIGN-ref2026-01.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/1.3 填写 核心看点、适合人群.md",
@@ -1051,7 +1054,6 @@
     "DailyNote/Journal/01 Daily/2026/12/2026-12-30.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-29.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/单剧详情页_生成提示词.md",
-    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/3 生成配音.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/2 生成原稿.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/01.稿件/原稿.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/references/voice.md",
@@ -1067,7 +1069,6 @@
     "_posts/AI/AI.md",
     "2 生成原稿.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/第02期_热门高分短剧2_db/script/SCRIPT.md",
-    "_posts/AI/短视频/影视解说类/类似账号、视频参考.md",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/fb087f3965ff893048e83dde369069b6_MD5.webp",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/d7b3cd6b7dbcd4ce544bf33d2d588c36_MD5.webp",
     "_posts/AI/原理、概念/Skill/skill 吴恩达/media/62da78891f4fccc2d2ed671ff8fcd28c_MD5.webp",
