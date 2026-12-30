@@ -51804,15 +51804,15 @@
     ],
     "cursor": {
       "from": {
-        "line": 187,
-        "ch": 0
+        "line": 167,
+        "ch": 370
       },
       "to": {
-        "line": 187,
-        "ch": 0
+        "line": 167,
+        "ch": 370
       }
     },
-    "scroll": 163.41261772260273
+    "scroll": 163.5381855867347
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-27.md": {
     "expandedKeys": [
@@ -52062,7 +52062,7 @@
         "ch": 86
       }
     },
-    "scroll": 0
+    "scroll": 2.375
   },
   "DailyNote/Journal/01 Daily/2026/12/2026-12-30.md": {
     "expandedKeys": [
@@ -52085,15 +52085,15 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 0,
+    "scroll": 0.7295081967213115,
     "cursor": {
       "from": {
         "line": 9,
-        "ch": 17
+        "ch": 68
       },
       "to": {
         "line": 9,
-        "ch": 17
+        "ch": 3
       }
     }
   },
@@ -52101,11 +52101,11 @@
     "expandedKeys": [],
     "cursor": {
       "from": {
-        "line": 2,
+        "line": 3,
         "ch": 0
       },
       "to": {
-        "line": 2,
+        "line": 3,
         "ch": 0
       }
     }
