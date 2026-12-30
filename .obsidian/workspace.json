@@ -814,7 +814,8 @@
               "title": "1.3 填写 核心看点、适合人群"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -903,7 +904,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/SKILL.md",
+                "file": "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/4.1 设计每部剧的背景和动画.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -988,13 +989,13 @@
       "agent-hub:DuoAI-Agent-hub": false
     }
   },
-  "active": "f274d4141c70de2d",
+  "active": "961b7fcebc1500eb",
   "lastOpenFiles": [
+    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/SKILL.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/4.1 设计每部剧的背景和动画.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/xiaopu-motion-generator/SKILL.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-30.md",
     "DailyNote/Journal/01 Daily/2026/12/2026-12-29.md",
-    "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/SKILL.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/视频/第02期_热门高分短剧1_db/单剧详情页_生成提示词.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/3 生成配音.md",
     "file:/Users/ll/Desktop/资料/视频博主/0.数剧/shuju/references/2 生成原稿.md",
